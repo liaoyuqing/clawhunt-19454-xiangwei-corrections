@@ -253,7 +253,7 @@ path,role,author,source,method,license,modifiable,sha256
 "reference/src/lib/validation.ts","reference-solution","AsterCode delivery (AI agent)","original (fictional/synthetic)","在初始工程上手写修复（与 workspace 同路径文件为修复后版本）","MIT","yes","4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
 "reference/tests/repro.mjs","reference-solution","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","MIT","yes","ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
 "reference/tsconfig.json","reference-solution","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","CC BY 4.0","yes","a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
-"scripts/build-manifest.mjs","repo-tooling","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","MIT","yes","c7c73933ab8facdb2aa15e16c98f4ee64703632c05c5d710a1fd5d8f771fdc68"
+"scripts/build-manifest.mjs","repo-tooling","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","MIT","yes","4004abae5382d9e3a88c4b567eea696edd87d0ec7c73452e56445b8249df21d2"
 "variants/alt/.env.example","alternate-correct-implementation","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","CC BY 4.0","yes","c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
 "variants/alt/.gitignore","alternate-correct-implementation","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","CC BY 4.0","yes","1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
 "variants/alt/README.md","alternate-correct-implementation","AsterCode delivery (AI agent)","original (fictional/synthetic)","手写文档/脚本","CC BY 4.0","yes","862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"

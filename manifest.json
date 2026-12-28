@@ -3,12 +3,12 @@
   "order": "ClawHunt 19454",
   "title": "巷尾更正台 · Next.js 全栈缺陷修复题包",
   "version": "1.0.0",
-  "generatedAt": "2026-12-28T17:21:46.383Z",
+  "generatedAt": "2026-12-28T17:35:15.880Z",
   "generator": "scripts/build-manifest.mjs",
   "note": "逐文件 SHA-256；不含 manifest.json 自身，也不含 node_modules/.next/本地数据库/临时日志。",
   "totals": {
-    "files": 353,
-    "bytes": 1219180
+    "files": 354,
+    "bytes": 1314491
   },
   "files": [
     {
@@ -31,6 +31,13 @@
       "license": "CC BY 4.0",
       "size": 1841,
       "sha256": "d8ed132a0f78989a7c07c3580f80c00d7ef4d757348ca3d415319af638439797"
+    },
+    {
+      "path": "PROVENANCE.csv",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 95159,
+      "sha256": "e99701e4ee2c8070a37f61fb8b9276214d708dc9180931ddeff515c73965076d"
     },
     {
       "path": "PROVENANCE.md",
@@ -1793,8 +1800,8 @@
       "path": "scripts/build-manifest.mjs",
       "role": "repo-tooling",
       "license": "MIT",
-      "size": 5415,
-      "sha256": "c7c73933ab8facdb2aa15e16c98f4ee64703632c05c5d710a1fd5d8f771fdc68"
+      "size": 5567,
+      "sha256": "4004abae5382d9e3a88c4b567eea696edd87d0ec7c73452e56445b8249df21d2"
     },
     {
       "path": "variants/alt/.env.example",

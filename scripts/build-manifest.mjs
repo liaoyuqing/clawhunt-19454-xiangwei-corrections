@@ -76,9 +76,11 @@ for (const rel of all) {
 }
 fs.writeFileSync(path.join(REPO, 'PROVENANCE.csv'), provRows.join('\n') + '\n');
 
+// PROVENANCE.csv 是刚写出的，重新遍历后再生成 manifest，保证 manifest 覆盖它。
+const allForManifest = walk('').sort();
 const files = [];
 let bytes = 0;
-for (const rel of all) {
+for (const rel of allForManifest) {
   if (rel === 'manifest.json') continue;
   const stat = fs.statSync(path.join(REPO, rel));
   bytes += stat.size;
