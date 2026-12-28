@@ -1,0 +1,63 @@
+{
+  "ranAt": "2026-12-28T19:53:36.117Z",
+  "command": "node scripts/offline-matrix.mjs",
+  "allOk": true,
+  "rows": [
+    {
+      "root": "workspace",
+      "expect": "fail",
+      "exit": 1,
+      "ok": true,
+      "note": "初始缺陷工程：公开可见性/来源校验/重复发布事件必须失败",
+      "summaryLine": "[offline] scenarios=6 failedChecks=15 result=FAIL"
+    },
+    {
+      "root": "reference",
+      "expect": "pass",
+      "exit": 0,
+      "ok": true,
+      "note": "参考解：存储层全部通过",
+      "summaryLine": "[offline] scenarios=6 failedChecks=0 result=PASS"
+    },
+    {
+      "root": "variants/alt",
+      "expect": "pass",
+      "exit": 0,
+      "ok": true,
+      "note": "另一正确实现（唯一索引冲突幂等）：全部通过",
+      "summaryLine": "[offline] scenarios=6 failedChecks=0 result=PASS"
+    },
+    {
+      "root": "controls/c1-list-tag-only",
+      "expect": "pass",
+      "exit": 0,
+      "ok": true,
+      "note": "只在 Next 缓存 tag 失效处有缺陷，存储层与参考解一致",
+      "summaryLine": "[offline] scenarios=6 failedChecks=0 result=PASS"
+    },
+    {
+      "root": "controls/c2-swallow-redirect",
+      "expect": "pass",
+      "exit": 0,
+      "ok": true,
+      "note": "只在 redirect 被 try/catch 吞掉处有缺陷，存储层与参考解一致",
+      "summaryLine": "[offline] scenarios=6 failedChecks=0 result=PASS"
+    },
+    {
+      "root": "controls/c3-unfiltered-detail",
+      "expect": "fail",
+      "exit": 1,
+      "ok": true,
+      "note": "公开详情查询未过滤 status，O2/O6 必须失败",
+      "summaryLine": "[offline] scenarios=6 failedChecks=7 result=FAIL"
+    },
+    {
+      "root": "controls/c4-button-only",
+      "expect": "fail",
+      "exit": 1,
+      "ok": true,
+      "note": "服务端无状态/修订约束与幂等，O3 重复发布必须失败",
+      "summaryLine": "[offline] scenarios=6 failedChecks=1 result=FAIL"
+    }
+  ]
+}

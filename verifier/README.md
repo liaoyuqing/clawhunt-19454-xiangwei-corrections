@@ -34,6 +34,20 @@ node verifier/run-matrix.mjs --deps-dir workspace/node_modules --out-dir evidenc
 7. 用 Node 内置 `node:sqlite` 只读查询最终数据库状态（状态、修订号、事件数、修订快照数）；
 8. 按 `rubric.json` 计分并输出结论；全部场景通过才退出 0。
 
+## 离线自测（补充，不参与 rubric；不依赖 npm 网络/构建/HTTP 服务）
+
+题包另有零依赖的离线自测（只用 Node 22 内置模块 `node:sqlite` / `node:fs` / `node:path` / `node:os` / `node:url`），直接加载被验收工程的 `src/lib/core.mjs`——也就是 Next.js Server Actions 与公开页数据层调用的同一份存储层核心——在临时 SQLite 数据库上断言存储层行为：
+
+```text
+node <工程目录>/scripts/offline-selftest.mjs             # 在工程目录内运行
+node scripts/offline-selftest.mjs --root workspace       # 从仓库根对指定工程运行
+node scripts/offline-matrix.mjs                          # 7 个工程的离线矩阵，日志在 evidence/offline/
+```
+
+覆盖：公开可见性（列表/详情只含 published）、发布（来源校验、补填来源、重复提交幂等、单条事件、失败完整回滚）、修订已刊稿、撤回、新建/保存草稿回归。**不覆盖** Next 数据缓存失效、页面/HTTP 交互、会话隔离——这些仍由本 verifier 的 V1–V9（生产模式）负责，离线自测不能替代 rubric。
+
+离线矩阵期望与实际（`evidence/offline/summary.json`）：workspace exit=1（15 项检查失败）、controls/c3 exit=1（7 项）、controls/c4 exit=1（1 项）必须失败；reference、variants/alt、controls/c1、controls/c2 的存储层 exit=0 通过（c1/c2 的缺陷只在 Next 缓存/redirect 层，由 V3/V4/V6/V7 抓出）。
+
 ## 场景 × 评分项
 
 | 场景 | 覆盖内容 | 评分项 |

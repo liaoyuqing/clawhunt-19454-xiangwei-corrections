@@ -25,6 +25,17 @@ pnpm test:repro        # 生产模式黑盒复现测试：初始工程应有失�
 pnpm typecheck
 ```
 
+**离线自测（不依赖 npm 网络、不运行 next build、不启动 HTTP 服务，只需要 Node 22）：**
+
+```
+node scripts/offline-selftest.mjs      # 在任一工程目录内运行
+# 在仓库根运行：node scripts/offline-selftest.mjs --root <workspace|reference|variants/alt|controls/...>
+```
+
+- 存储层核心逻辑在 `src/lib/core.mjs`（零第三方依赖的 ES 模块，只接收 `node:sqlite` 的数据库实例；Next.js Server Actions 与公开页数据层都调用它）。
+- 离线自测用临时 SQLite 数据库与 `data/seed.json` 验证：公开可见性（列表/详情只含 published）、发布（来源校验、补填来源、重复提交幂等、单条事件）、修订、撤回、新建/保存草稿回归；初始工程应有失败项，修复后应全部通过。
+- 离线自测不覆盖 Next 数据缓存失效、页面/HTTP 交互与会话隔离，这些仍需生产模式的 `pnpm test:repro` 或 verifier（需安装依赖并构建）。
+
 首次请求数据库为空时会自动写入种子数据。`DATABASE_PATH` 可覆盖默认数据库路径 `data/corrections.db`。
 Next 数据缓存会落盘在 `.next/cache` 并跨 `next start` 重启保留；`pnpm test:repro` 每次启动服务前会清除它，保证 `db:reset` 后重复运行可复现。手工验证时若重置了数据库又重启了服务，也应清除 `.next/cache` 或重新构建。
 

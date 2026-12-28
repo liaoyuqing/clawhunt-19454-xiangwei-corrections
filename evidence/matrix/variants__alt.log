@@ -1,8 +1,8 @@
 [harness] 复用依赖: E:\AI接单\Clawhunt\delivery\work\19454\repo\workspace\node_modules
-[verifier] temp project: E:\Temp\xiangwei-verify-VtQGtY
+[verifier] temp project: E:\Temp\xiangwei-verify-PJ41oH
 [harness] pnpm run build ...
 [harness] pnpm run db:reset ...
-[verifier] production server: http://127.0.0.1:52365
+[verifier] production server: http://127.0.0.1:65205
 PASS  V1-build-and-boot  生产模式独立构建并启动，健康检查与种子数据就绪
 PASS  V2-anonymous-visibility  匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC
 PASS  V3-publish-flow  发布草稿：校验来源、303 确认跳转、公开立即生效、重复提交幂等
@@ -25,5 +25,5 @@ rubric: 巷尾更正台 · Next.js 全栈缺陷修复评分表
   [x] R9 回归：新建草稿、保存草稿仍为草稿  7/7
 score: 100/100  passed: true
 report: E:\AI接单\Clawhunt\delivery\work\19454\repo\evidence\matrix\variants__alt.json
-(node:36340) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:32148) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)

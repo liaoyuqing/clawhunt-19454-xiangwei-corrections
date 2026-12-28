@@ -1,12 +1,12 @@
 {
   "tool": "xiangwei-corrections-verifier",
   "rubricVersion": 1,
-  "startedAt": "2026-12-28T16:58:30.911Z",
+  "startedAt": "2026-12-28T19:28:41.494Z",
   "root": "E:\\AI接单\\Clawhunt\\delivery\\work\\19454\\repo\\controls\\c1-list-tag-only",
   "passcode": "xiangwei-desk-demo",
   "build": {
     "status": 0,
-    "tail": " ƒ /desk/login                            138 B         103 kB\n├ ƒ /desk/new                              176 B         106 kB\n└ ƒ /desk/preview/[id]                     176 B         106 kB\n+ First Load JS shared by all             103 kB\n  ├ chunks/520-fd1327f5c7560097.js       46.4 kB\n  ├ chunks/b78425d4-13173802a2ac3e01.js  54.2 kB\n  └ other shared chunks (total)          1.91 kB\n\n\n○  (Static)   prerendered as static content\nƒ  (Dynamic)  server-rendered on demand\n\n$ next build\n(node:7924) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22432) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32472) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:47736) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:42272) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:47980) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+    "tail": "ƒ /desk/login                            138 B         103 kB\n├ ƒ /desk/new                              176 B         106 kB\n└ ƒ /desk/preview/[id]                     176 B         106 kB\n+ First Load JS shared by all             103 kB\n  ├ chunks/520-fd1327f5c7560097.js       46.4 kB\n  ├ chunks/b78425d4-13173802a2ac3e01.js  54.2 kB\n  └ other shared chunks (total)          1.91 kB\n\n\n○  (Static)   prerendered as static content\nƒ  (Dynamic)  server-rendered on demand\n\n$ next build\n(node:54104) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:55144) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:51716) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:42160) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34260) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35624) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
   },
   "scenarios": [
     {
@@ -17,7 +17,7 @@
         {
           "name": "next build 退出码 0",
           "ok": true,
-          "detail": "exit=0 te is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:47980) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+          "detail": "exit=0 te is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35624) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
         },
         {
           "name": "/api/health 200 且 ok=true",
@@ -586,7 +586,7 @@
         {
           "name": "错误口令跳 /desk/login?error=1",
           "ok": true,
-          "detail": "status=303 location=http://localhost:63590/desk/login?error=1"
+          "detail": "status=303 location=http://localhost:61639/desk/login?error=1"
         },
         {
           "name": "错误口令不设置会话 cookie",
@@ -708,7 +708,7 @@
         {
           "name": "自动生成的 slug 非空且格式合法",
           "ok": true,
-          "detail": "slug=gengzheng-my7iyg6z-lu3hno"
+          "detail": "slug=gengzheng-my7oeykj-cnonv3"
         },
         {
           "name": "重名 slug 被拒绝并提示",
@@ -825,5 +825,5 @@
   },
   "mustPassOk": false,
   "rubricWeightSum": 100,
-  "finishedAt": "2026-12-28T17:01:54.577Z"
+  "finishedAt": "2026-12-28T19:34:42.908Z"
 }

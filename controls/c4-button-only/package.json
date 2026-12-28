@@ -9,7 +9,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "db:reset": "node scripts/db-reset.mjs",
-    "test:repro": "node tests/repro.mjs"
+    "test:repro": "node tests/repro.mjs",
+    "test:offline": "node scripts/offline-selftest.mjs"
   },
   "dependencies": {
     "next": "15.5.31",

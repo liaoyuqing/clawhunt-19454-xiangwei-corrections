@@ -41,6 +41,9 @@ function roleOf(rel) {
   return 'package-doc-or-meta';
 }
 function methodOf(rel) {
+  if (rel.endsWith('/scripts/offline-selftest.mjs') || rel === 'scripts/offline-selftest.mjs') return '原创离线自测脚本（仅 Node 22 内置模块，零第三方依赖）';
+  if (rel.endsWith('/scripts/offline-matrix.mjs') || rel === 'scripts/offline-matrix.mjs') return '原创离线矩阵脚本（逐个运行 7 个工程的离线自测）';
+  if (rel.endsWith('/src/lib/core.mjs')) return '零第三方依赖存储层核心（ES 模块，Server Actions 与离线自测共用）';
   if (rel.endsWith('seed.json')) return '原创虚构合成数据（手写 JSON）';
   if (rel.endsWith('schema.sql')) return '手写 SQL 结构';
   if (rel.startsWith('workspace/src/')) return '手写 TypeScript/TSX（Next.js 15 App Router）';

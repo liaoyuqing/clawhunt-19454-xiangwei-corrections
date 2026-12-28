@@ -1,0 +1,12 @@
+[offline] root=E:\AI接单\Clawhunt\delivery\work\19454\repo\reference
+[offline] node=v22.22.2 core=E:\AI接单\Clawhunt\delivery\work\19454\repo\reference\src\lib\core.mjs (no npm network, no build, no HTTP server)
+PASS  O1  种子与结构就绪（6 条合成种子）
+PASS  O2  公开可见性：列表与详情只暴露 published
+PASS  O3  发布：来源校验、单条事件、重复提交幂等、补填来源
+PASS  O4  修订已刊稿：revision+1、修订快照、revised 事件、公开内容更新
+PASS  O5  撤回已刊稿：状态、事件、公开隐藏
+PASS  O6  回归：新建草稿（自动/重名/非法 slug）与保存草稿（仍为草稿且不公开）
+
+[offline] scenarios=6 failedChecks=0 result=PASS
+(node:36844) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

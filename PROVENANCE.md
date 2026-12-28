@@ -8,6 +8,8 @@
 
 - 场景设定：虚构的「巷尾晚报」更正编发台；四组缺陷对应编发台试运行反馈（见 `workspace/REPORTS/01`–`04`）。
 - 工程：Next.js 15 App Router + React 19 + TypeScript + Node 内置 SQLite；初始缺陷工程 `workspace/` 可独立构建与启动。
+- 存储层核心：`src/lib/core.mjs`（零第三方依赖 ES 模块，只接收 `node:sqlite` 的数据库实例）承载公开查询、发布/修订/撤回、新建/保存草稿与校验；Next.js Server Actions 与公开页数据层调用它。
+- 离线自测：各工程 `scripts/offline-selftest.mjs` 与仓库根 `scripts/offline-matrix.mjs` 只用 Node 22 内置模块加载同一份 `core.mjs` 与临时 SQLite 数据库进行断言，不访问 npm 网络、不构建、不启动 HTTP 服务；用于兑现 AC2 的离线可运行复现路径。
 - 参考解 `reference/`：在初始工程上修复四组缺陷（公开 loader 仅取 published；发布校验 + 事务内条件更新 + 幂等；提交后失效列表/详情缓存 tag；发布按钮移入表单并在服务端约束重复提交），其余结构保持不变。
 - 另一正确实现 `variants/alt/`：改用单一公开缓存失效 tag；在 `publication_events` 上加唯一索引 `(correction_id, kind, revision)`，发布时靠唯一约束冲突判定幂等。
 - 对照实现 `controls/`：每个只保留一处未修复/规避点（只清列表不清详情、只换错误提示仍吞 redirect、列表过滤但详情过滤缺失、只禁用按钮但服务端无约束），用于证明 verifier 会变红。

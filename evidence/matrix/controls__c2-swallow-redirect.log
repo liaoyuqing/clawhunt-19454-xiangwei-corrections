@@ -1,16 +1,18 @@
 [harness] 复用依赖: E:\AI接单\Clawhunt\delivery\work\19454\repo\workspace\node_modules
-[verifier] temp project: E:\Temp\xiangwei-verify-ozJruT
+[verifier] temp project: E:\Temp\xiangwei-verify-6XLEEA
 [harness] pnpm run build ...
 [harness] pnpm run db:reset ...
-[verifier] production server: http://127.0.0.1:60387
+[verifier] production server: http://127.0.0.1:50440
 PASS  V1-build-and-boot  生产模式独立构建并启动，健康检查与种子数据就绪
 PASS  V2-anonymous-visibility  匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC
 FAIL  V3-publish-flow  发布草稿：校验来源、303 确认跳转、公开立即生效、重复提交幂等
         - 发布响应 303（不是 200 报错页） :: status=200
         - 303 指向 /desk?published=<slug> :: location=
         - 确认页提示可见且含标题 :: status=200
+        - 重复提交：幂等确认页或 ALREADY_PUBLISHED 提示 :: status=200 location=
 FAIL  V4-double-submit  并发双击发布：同一修订只留一条事件，修订号只加一次
-        - 每个响应均为确认页或 ALREADY_PUBLISHED 提示 :: statuses=200,303
+        - 至少一个请求到达确认页 :: statuses=200,200
+        - 每个响应均为确认页或 ALREADY_PUBLISHED 提示 :: statuses=200,200
 FAIL  V5-validation-rollback  来源备注缺失：拒绝发布、完整回滚、role=alert；补填来源后可成功发布
         - 补填来源后发布响应 303 :: status=200
         - 补填来源后跳转确认页 :: location=
@@ -31,5 +33,5 @@ rubric: 巷尾更正台 · Next.js 全栈缺陷修复评分表
   [x] R9 回归：新建草稿、保存草稿仍为草稿  7/7
 score: 60/100  passed: false
 report: E:\AI接单\Clawhunt\delivery\work\19454\repo\evidence\matrix\controls__c2-swallow-redirect.json
-(node:39256) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:39560) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)

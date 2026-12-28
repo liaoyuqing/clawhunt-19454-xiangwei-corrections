@@ -1,8 +1,8 @@
 [harness] 复用依赖: E:\AI接单\Clawhunt\delivery\work\19454\repo\workspace\node_modules
-[verifier] temp project: E:\Temp\xiangwei-verify-V4tiOm
+[verifier] temp project: E:\Temp\xiangwei-verify-kmGSKe
 [harness] pnpm run build ...
 [harness] pnpm run db:reset ...
-[verifier] production server: http://127.0.0.1:52758
+[verifier] production server: http://127.0.0.1:62314
 PASS  V1-build-and-boot  生产模式独立构建并启动，健康检查与种子数据就绪
 FAIL  V2-anonymous-visibility  匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC
         - 公开列表不含未刊草稿
@@ -37,7 +37,7 @@ FAIL  V5-validation-rollback  来源备注缺失：拒绝发布、完整回滚�
         - 数据库仍为草稿 :: status=published
         - published_at 仍为空
         - 未写入发布事件 :: count=1
-        - 回滚后 updated_at 不变 :: 2026-12-21T09:30:00.000Z -> 2026-12-28T16:54:29.754Z
+        - 回滚后 updated_at 不变 :: 2026-12-21T09:30:00.000Z -> 2026-12-28T19:25:16.849Z
         - 回滚后事件总数不变 :: 0 -> 1
         - 补填来源前 publish-form 仍存在
 FAIL  V6-retract-flow  撤回已刊稿：303 确认、公开下一请求 404、列表移除、一条事件
@@ -65,5 +65,5 @@ rubric: 巷尾更正台 · Next.js 全栈缺陷修复评分表
   [ ] R9 回归：新建草稿、保存草稿仍为草稿  0/7
 score: 18/100  passed: false
 report: E:\AI接单\Clawhunt\delivery\work\19454\repo\evidence\matrix\workspace.json
-(node:26012) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:27928) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,19 @@
+[offline] root=E:\AI接单\Clawhunt\delivery\work\19454\repo\controls\c3-unfiltered-detail
+[offline] node=v22.22.2 core=E:\AI接单\Clawhunt\delivery\work\19454\repo\controls\c3-unfiltered-detail\src\lib\core.mjs (no npm network, no build, no HTTP server)
+PASS  O1  种子与结构就绪（6 条合成种子）
+        - 公开详情 2026-12-20-river-fog 为 null
+        - 公开详情 2026-12-21-crossword-answer 为 null
+        - 公开详情 2026-12-22-lunar-calendar 为 null
+        - 公开详情 2026-12-17-obituary-age 为 null
+FAIL  O2  公开可见性：列表与详情只暴露 published
+PASS  O3  发布：来源校验、单条事件、重复提交幂等、补填来源
+PASS  O4  修订已刊稿：revision+1、修订快照、revised 事件、公开内容更新
+        - 公开详情为 null
+FAIL  O5  撤回已刊稿：状态、事件、公开隐藏
+        - 新草稿不出现在公开列表/详情
+        - 保存后草稿仍不公开
+FAIL  O6  回归：新建草稿（自动/重名/非法 slug）与保存草稿（仍为草稿且不公开）
+
+[offline] scenarios=6 failedChecks=7 result=FAIL
+(node:59480) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

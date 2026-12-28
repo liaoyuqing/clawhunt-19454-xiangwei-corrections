@@ -3,12 +3,12 @@
   "order": "ClawHunt 19454",
   "title": "巷尾更正台 · Next.js 全栈缺陷修复题包",
   "version": "1.0.0",
-  "generatedAt": "2026-12-28T17:35:15.880Z",
+  "generatedAt": "2026-12-28T19:53:39.496Z",
   "generator": "scripts/build-manifest.mjs",
   "note": "逐文件 SHA-256；不含 manifest.json 自身，也不含 node_modules/.next/本地数据库/临时日志。",
   "totals": {
-    "files": 354,
-    "bytes": 1314491
+    "files": 381,
+    "bytes": 1501780
   },
   "files": [
     {
@@ -36,22 +36,22 @@
       "path": "PROVENANCE.csv",
       "role": "package-doc-or-meta",
       "license": "CC BY 4.0",
-      "size": 95159,
-      "sha256": "e99701e4ee2c8070a37f61fb8b9276214d708dc9180931ddeff515c73965076d"
+      "size": 102590,
+      "sha256": "4babd862bd3c8f4ab5886118c49c013bb4da6f6cbfd0a1e49dda6706199a5b56"
     },
     {
       "path": "PROVENANCE.md",
       "role": "package-doc-or-meta",
       "license": "CC BY 4.0",
-      "size": 3186,
-      "sha256": "5043cb1adbbf40e7ea79b534348e5ed9994fa79f01be0e753350f7a0e0b4badb"
+      "size": 3739,
+      "sha256": "67476478ca6062806fde9e919bfb581accea5f3d0c68971e58fc7a2a87b45dad"
     },
     {
       "path": "README.md",
       "role": "package-doc-or-meta",
       "license": "CC BY 4.0",
-      "size": 8220,
-      "sha256": "cac1e3dca708d0f0e42626dcf2f65231930d6b4634794f27b00642f201dca0b0"
+      "size": 11910,
+      "sha256": "16d8ab924d62b391698e94e4246b2a0da0b7b728433b8e21e45f97de28489090"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -78,8 +78,8 @@
       "path": "controls/c1-list-tag-only/README.md",
       "role": "control-c1-list-tag-only",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "controls/c1-list-tag-only/REPORTS/01-editor.md",
@@ -113,8 +113,8 @@
       "path": "controls/c1-list-tag-only/TASK.md",
       "role": "control-c1-list-tag-only",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "controls/c1-list-tag-only/data/schema.sql",
@@ -148,8 +148,8 @@
       "path": "controls/c1-list-tag-only/package.json",
       "role": "control-c1-list-tag-only",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "controls/c1-list-tag-only/pnpm-lock.yaml",
@@ -173,11 +173,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "controls/c1-list-tag-only/scripts/offline-selftest.mjs",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "controls/c1-list-tag-only/src/actions/corrections.ts",
       "role": "control-c1-list-tag-only",
       "license": "MIT",
-      "size": 11281,
-      "sha256": "ed93d891d748a38fff3f8ffb3e1a80381e30044171e967157b4959a6c828d85b"
+      "size": 3664,
+      "sha256": "cd5dd3acb5d13937349790635b2bbe9722c001766d5ca390ab5371c232f3bf7c"
     },
     {
       "path": "controls/c1-list-tag-only/src/app/api/desk/logout/route.ts",
@@ -306,6 +313,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "controls/c1-list-tag-only/src/lib/core.mjs",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 11154,
+      "sha256": "fbccd662c47a120d0094b4d9abef364546c177ce257f3714539c301c3b9fee70"
+    },
+    {
       "path": "controls/c1-list-tag-only/src/lib/db.ts",
       "role": "control-c1-list-tag-only",
       "license": "MIT",
@@ -323,8 +337,8 @@
       "path": "controls/c1-list-tag-only/src/lib/public-data.ts",
       "role": "control-c1-list-tag-only",
       "license": "MIT",
-      "size": 1777,
-      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "controls/c1-list-tag-only/src/lib/rows.ts",
@@ -358,8 +372,8 @@
       "path": "controls/c1-list-tag-only/src/lib/validation.ts",
       "role": "control-c1-list-tag-only",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "controls/c1-list-tag-only/tests/repro.mjs",
@@ -393,8 +407,8 @@
       "path": "controls/c2-swallow-redirect/README.md",
       "role": "control-c2-swallow-redirect",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "controls/c2-swallow-redirect/REPORTS/01-editor.md",
@@ -428,8 +442,8 @@
       "path": "controls/c2-swallow-redirect/TASK.md",
       "role": "control-c2-swallow-redirect",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "controls/c2-swallow-redirect/data/schema.sql",
@@ -463,8 +477,8 @@
       "path": "controls/c2-swallow-redirect/package.json",
       "role": "control-c2-swallow-redirect",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "controls/c2-swallow-redirect/pnpm-lock.yaml",
@@ -488,11 +502,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "controls/c2-swallow-redirect/scripts/offline-selftest.mjs",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "controls/c2-swallow-redirect/src/actions/corrections.ts",
       "role": "control-c2-swallow-redirect",
       "license": "MIT",
-      "size": 11424,
-      "sha256": "bea00157915e803d877e4d3bf972b80cb67e8d7cf01274c33ffd1a4fe94f6d21"
+      "size": 3853,
+      "sha256": "270601440a35bbbc20733309f725b518fe826a9c08bc7e3dae3e8e04a9183b23"
     },
     {
       "path": "controls/c2-swallow-redirect/src/app/api/desk/logout/route.ts",
@@ -621,6 +642,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "controls/c2-swallow-redirect/src/lib/core.mjs",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 11154,
+      "sha256": "fbccd662c47a120d0094b4d9abef364546c177ce257f3714539c301c3b9fee70"
+    },
+    {
       "path": "controls/c2-swallow-redirect/src/lib/db.ts",
       "role": "control-c2-swallow-redirect",
       "license": "MIT",
@@ -638,8 +666,8 @@
       "path": "controls/c2-swallow-redirect/src/lib/public-data.ts",
       "role": "control-c2-swallow-redirect",
       "license": "MIT",
-      "size": 1777,
-      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "controls/c2-swallow-redirect/src/lib/rows.ts",
@@ -673,8 +701,8 @@
       "path": "controls/c2-swallow-redirect/src/lib/validation.ts",
       "role": "control-c2-swallow-redirect",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "controls/c2-swallow-redirect/tests/repro.mjs",
@@ -708,8 +736,8 @@
       "path": "controls/c3-unfiltered-detail/README.md",
       "role": "control-c3-unfiltered-detail",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "controls/c3-unfiltered-detail/REPORTS/01-editor.md",
@@ -743,8 +771,8 @@
       "path": "controls/c3-unfiltered-detail/TASK.md",
       "role": "control-c3-unfiltered-detail",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "controls/c3-unfiltered-detail/data/schema.sql",
@@ -778,8 +806,8 @@
       "path": "controls/c3-unfiltered-detail/package.json",
       "role": "control-c3-unfiltered-detail",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "controls/c3-unfiltered-detail/pnpm-lock.yaml",
@@ -803,11 +831,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "controls/c3-unfiltered-detail/scripts/offline-selftest.mjs",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "controls/c3-unfiltered-detail/src/actions/corrections.ts",
       "role": "control-c3-unfiltered-detail",
       "license": "MIT",
-      "size": 11251,
-      "sha256": "88ce60d5bdfcd5283918029037aed2d4a3345c122812af6a6d7146b0527b3370"
+      "size": 3648,
+      "sha256": "d1f44afc7239af9e7d35acb064c69a3d75fd880d3f542ffae3fac28a561ba431"
     },
     {
       "path": "controls/c3-unfiltered-detail/src/app/api/desk/logout/route.ts",
@@ -936,6 +971,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "controls/c3-unfiltered-detail/src/lib/core.mjs",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 11129,
+      "sha256": "019c42d8a72fad147c1db6f750836a578c3bc3331f4b960b1b865f717d916c87"
+    },
+    {
       "path": "controls/c3-unfiltered-detail/src/lib/db.ts",
       "role": "control-c3-unfiltered-detail",
       "license": "MIT",
@@ -953,8 +995,8 @@
       "path": "controls/c3-unfiltered-detail/src/lib/public-data.ts",
       "role": "control-c3-unfiltered-detail",
       "license": "MIT",
-      "size": 1751,
-      "sha256": "d52bc676da002cb68ca94337bc4671043dafeabb31eaa4beb7b8ef7363062e63"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "controls/c3-unfiltered-detail/src/lib/rows.ts",
@@ -988,8 +1030,8 @@
       "path": "controls/c3-unfiltered-detail/src/lib/validation.ts",
       "role": "control-c3-unfiltered-detail",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "controls/c3-unfiltered-detail/tests/repro.mjs",
@@ -1023,8 +1065,8 @@
       "path": "controls/c4-button-only/README.md",
       "role": "control-c4-button-only",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "controls/c4-button-only/REPORTS/01-editor.md",
@@ -1058,8 +1100,8 @@
       "path": "controls/c4-button-only/TASK.md",
       "role": "control-c4-button-only",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "controls/c4-button-only/data/schema.sql",
@@ -1093,8 +1135,8 @@
       "path": "controls/c4-button-only/package.json",
       "role": "control-c4-button-only",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "controls/c4-button-only/pnpm-lock.yaml",
@@ -1118,11 +1160,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "controls/c4-button-only/scripts/offline-selftest.mjs",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "controls/c4-button-only/src/actions/corrections.ts",
       "role": "control-c4-button-only",
       "license": "MIT",
-      "size": 9628,
-      "sha256": "8dc94094ac0a20f13e93a5e01313748ea097fe7a3ed45fce6437c10e0c306619"
+      "size": 3648,
+      "sha256": "d1f44afc7239af9e7d35acb064c69a3d75fd880d3f542ffae3fac28a561ba431"
     },
     {
       "path": "controls/c4-button-only/src/app/api/desk/logout/route.ts",
@@ -1251,6 +1300,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "controls/c4-button-only/src/lib/core.mjs",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 10183,
+      "sha256": "989a9a20cee03bd2b2facf7a3307852c20420a63bf098ace85b26bfe15a74f75"
+    },
+    {
       "path": "controls/c4-button-only/src/lib/db.ts",
       "role": "control-c4-button-only",
       "license": "MIT",
@@ -1268,8 +1324,8 @@
       "path": "controls/c4-button-only/src/lib/public-data.ts",
       "role": "control-c4-button-only",
       "license": "MIT",
-      "size": 1777,
-      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "controls/c4-button-only/src/lib/rows.ts",
@@ -1303,8 +1359,8 @@
       "path": "controls/c4-button-only/src/lib/validation.ts",
       "role": "control-c4-button-only",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "controls/c4-button-only/tests/repro.mjs",
@@ -1339,147 +1395,224 @@
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 23756,
-      "sha256": "761530bb492db38f616c55219602ff77f9f8b8400402086da913aa3dc538760d"
+      "sha256": "4eb42fae69fc997de1b701c0cef1acf74635ad97aed4ca36d53196bc0a66d364"
     },
     {
       "path": "evidence/matrix/controls__c1-list-tag-only.log",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 3216,
-      "sha256": "b36583dd6c35d233c34503d4848cf2291af68e0f5b3618ce66d24080fd861ab7"
+      "size": 3217,
+      "sha256": "28436b414f7b86b5405f658a238a863dd910b02a201ec99bafac737bdabfbaa8"
     },
     {
       "path": "evidence/matrix/controls__c2-swallow-redirect.json",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 24025,
-      "sha256": "2247e913ce8d86b2fe1b8f0332fa919de033879b0848b687c0bf99b313a6ece6"
+      "size": 23991,
+      "sha256": "d561421ae85e46186d4f003aee1f7d6a103f6a380fe61ce1fc385f4c374684c2"
     },
     {
       "path": "evidence/matrix/controls__c2-swallow-redirect.log",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 2640,
-      "sha256": "ba87b7afa9af9ce0eb3dffc6a4de08de15f1bf56f4b0816773573c0909b0a937"
+      "size": 2797,
+      "sha256": "b5767f307221e8369bee7c30452a789313a83e0e842383a21f3f1369b5d017fb"
     },
     {
       "path": "evidence/matrix/controls__c3-unfiltered-detail.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 24109,
-      "sha256": "30ed8bab1106ef454344de6f2166bdd8e01f0cba0fc4085bb1fc2152bf138ea3"
+      "sha256": "b73c893bcd7e07616db19d421b46001c0697bd4a88dec3f5f901c1c053fd34f5"
     },
     {
       "path": "evidence/matrix/controls__c3-unfiltered-detail.log",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 2673,
-      "sha256": "cf23b27931e2bade3e8016697c28c55ceacfc501357e38eb4113236839fadb4b"
+      "size": 2674,
+      "sha256": "127c7a7acbfea86ac70a0d1e2d3388b6877968da07e7f7cf98d193fc4061d200"
     },
     {
       "path": "evidence/matrix/controls__c4-button-only.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 24094,
-      "sha256": "c547081b092dd867e64838d4db4cc560c2c7bf28205b55909002648adbec6daf"
+      "sha256": "d4189121e91012af78504d5068ff9d4fc9ea8b309ac6bd6f35e759572c826780"
     },
     {
       "path": "evidence/matrix/controls__c4-button-only.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 2358,
-      "sha256": "686f7394c363b580504d6782ae9ee1c7a4d9870328e48ae94d7bffc3bea595b2"
+      "sha256": "01c28bc318927cffa1f4a7e515068b88130c95a335dedb1d4fd9df03c9593403"
     },
     {
       "path": "evidence/matrix/matrix-summary.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 2729,
-      "sha256": "9af1e9a17c3565645a9d931148b29f6d84b8d48a2c216f184cc21c3759ea14bd"
+      "sha256": "3c774d8de1430ad6e7dd567c6a7be1107b5dabde6709c8dfb99c5753f99e35f1"
     },
     {
       "path": "evidence/matrix/reference.json",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 24077,
-      "sha256": "9707bf99c28cc8c9892883499b6c6636f09c72569c404fa1cbe97c66c2f8f733"
+      "size": 24074,
+      "sha256": "d1eae51111e232161eb3a48a67ed64e5f176bc6482c8ca944420c565aeaa6b48"
     },
     {
       "path": "evidence/matrix/reference.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 2244,
-      "sha256": "62751ed4215d9e52a790de09cf0b0ddd4e6aca6bc19dd5b62074edd03bfaa88b"
+      "sha256": "f8661d641e23674c0dc68973fdab85d2514d81895450106f0e9c7ac5d8d6657d"
     },
     {
       "path": "evidence/matrix/variants__alt.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 24078,
-      "sha256": "5973768dd77654b8e484651c7045eb90ea17bf9f971b3b1ce121fca8c4c4909e"
+      "sha256": "9055aeae38b9041f975feca7fe6d2d54284bcfca2d7d4339f9a1966e314f0a06"
     },
     {
       "path": "evidence/matrix/variants__alt.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 2249,
-      "sha256": "5e9cf3b83cfd84fb54d64fc899c98dcf890af70c12a4108a0955be795b83f406"
+      "sha256": "f68c303235fba8fcda007c40d68ee747acaf2efb8bba1e8ff54849609208b063"
     },
     {
       "path": "evidence/matrix/workspace.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 23366,
-      "sha256": "7a119449b8be13ba940ad7de806834af4c308fe78315d83aa55afa863f2176ea"
+      "sha256": "b3167b5a76bfccd185a3fa6b02a19afbc9673a8beaf2108e0bf50ec34bf1dbb7"
     },
     {
       "path": "evidence/matrix/workspace.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 4691,
-      "sha256": "d0faf395170d89df0cb99210628c1ebe14f2728f4ef2510a5ef03e02fe8b738f"
+      "sha256": "f626c7cdc77e3f38e17e11358c3be28a66059d56051de2fe26a0a7b787a41bed"
+    },
+    {
+      "path": "evidence/offline-matrix.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 1530,
+      "sha256": "67c1cff35a3a65f146c365d6a11f1d4d1c4938957ddb3b80ab52ebbdaeafd279"
+    },
+    {
+      "path": "evidence/offline-selftest-reference.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2012,
+      "sha256": "17f7024d825d4d9ab0fb5d86fb03ce3176de207b9d0f604388a287d6be68e3cd"
+    },
+    {
+      "path": "evidence/offline-selftest-workspace.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 3522,
+      "sha256": "f5eb5826164e50f96609196c30cddd02848bb44d9d58dbc9063ed96b868f33a9"
+    },
+    {
+      "path": "evidence/offline/controls__c1-list-tag-only.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 927,
+      "sha256": "bc7ce3766227b6b045b012197168a34ed39c255a40c44ef463d57dee7d66c596"
+    },
+    {
+      "path": "evidence/offline/controls__c2-swallow-redirect.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 933,
+      "sha256": "bdb584de41b20517c72608dc70ce247daae83437bd14699c942d08b6d217d38a"
+    },
+    {
+      "path": "evidence/offline/controls__c3-unfiltered-detail.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 1282,
+      "sha256": "759f37fb857f0b3f276143d004cd57a040f0516e4c169962cc4f946dae2e054f"
+    },
+    {
+      "path": "evidence/offline/controls__c4-button-only.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 968,
+      "sha256": "8bd9469f7ab96764d9058fed80da1f5622e2c2257fdedab6949582c0557d4779"
+    },
+    {
+      "path": "evidence/offline/reference.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 895,
+      "sha256": "cf549e4c5894e6413ab16f4823dc988670649e5e7ed5d12f78cc9f7331c0afb1"
+    },
+    {
+      "path": "evidence/offline/summary.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 1969,
+      "sha256": "1ede5e642b43f871a685fa996b3f236f4b9333d5e4ad041968737e7f2ae7deb1"
+    },
+    {
+      "path": "evidence/offline/variants__alt.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 900,
+      "sha256": "87e31af0fe46998726c31a05151ea7c425b1a4f97e8f7b5adab260fcc44cdf44"
+    },
+    {
+      "path": "evidence/offline/workspace.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 1885,
+      "sha256": "cce298e8c59c126dd615a3de50d1fc8362cd97db67860a9b288c5d9c9ece9ccc"
     },
     {
       "path": "evidence/repro-reference.log",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 2638,
-      "sha256": "34ada31014f3d864d89880f20704ab8315ea550502fd1e10b94a0ebbdf0172f4"
+      "size": 8962,
+      "sha256": "40ada974e118edaddd90c2dbf002b7fb3cb9a2ee8108879c4e318c400f1e413d"
     },
     {
       "path": "evidence/repro-workspace.log",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 4714,
-      "sha256": "7c6bd6ea2671fa527855be79d28e4e1e2f6eaf6cf6eedc7662246c3c222bfcfb"
+      "size": 11260,
+      "sha256": "c5fc41c010377f4fb3e583ffcd53d45c0a45bb83ba6ebde30e164590b0a3a051"
     },
     {
       "path": "evidence/verifier-reference-standalone.json",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 24074,
-      "sha256": "a1c0a914506ad79a567eea9457672dd32332f2afd91383eb10c0e262e5d93356"
+      "sha256": "c3f53230030259797c5c5f3a271d6ac3b747dd0b9bf33f5f38e11baf19f7fd20"
     },
     {
       "path": "evidence/verifier-reference-standalone.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 3576,
-      "sha256": "5b24d1ca363190525a33f9a89b277c89c93a8177003636dc6bfd31a80c57b355"
+      "sha256": "1b6b92ab0d201c1f33e0db92b6f5728f17fa8de1579d3b4a1f4a157b8ddf8042"
     },
     {
       "path": "evidence/verifier-reference.json",
       "role": "evidence",
       "license": "CC BY 4.0",
-      "size": 24074,
-      "sha256": "f3cfa7320ebc4ecfca561cc08fc7addd4fbca97f5b943d9b3fd2544286c9066d"
+      "size": 24076,
+      "sha256": "7610866a5e69ef1f9f875fbbad74049b2232cf6249abcf4dd6e9533aebbb9c4c"
     },
     {
       "path": "evidence/verifier-reference.log",
       "role": "evidence",
       "license": "CC BY 4.0",
       "size": 3592,
-      "sha256": "1a299790d2465c09f30b51d4bc1f6a4be04a47c43be114d1de8b8f4327023021"
+      "sha256": "38f9379e37a72908453515fbe31172479d2998d8cb4925f9c57c95efc21197ef"
     },
     {
       "path": "reference/.env.example",
@@ -1499,8 +1632,8 @@
       "path": "reference/README.md",
       "role": "reference-solution",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "reference/REPORTS/01-editor.md",
@@ -1534,8 +1667,8 @@
       "path": "reference/TASK.md",
       "role": "reference-solution",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "reference/data/schema.sql",
@@ -1569,8 +1702,8 @@
       "path": "reference/package.json",
       "role": "reference-solution",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "reference/pnpm-lock.yaml",
@@ -1594,11 +1727,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "reference/scripts/offline-selftest.mjs",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "reference/src/actions/corrections.ts",
       "role": "reference-solution",
       "license": "MIT",
-      "size": 11251,
-      "sha256": "88ce60d5bdfcd5283918029037aed2d4a3345c122812af6a6d7146b0527b3370"
+      "size": 3648,
+      "sha256": "d1f44afc7239af9e7d35acb064c69a3d75fd880d3f542ffae3fac28a561ba431"
     },
     {
       "path": "reference/src/app/api/desk/logout/route.ts",
@@ -1727,6 +1867,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "reference/src/lib/core.mjs",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 11154,
+      "sha256": "fbccd662c47a120d0094b4d9abef364546c177ce257f3714539c301c3b9fee70"
+    },
+    {
       "path": "reference/src/lib/db.ts",
       "role": "reference-solution",
       "license": "MIT",
@@ -1744,8 +1891,8 @@
       "path": "reference/src/lib/public-data.ts",
       "role": "reference-solution",
       "license": "MIT",
-      "size": 1777,
-      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "reference/src/lib/rows.ts",
@@ -1779,8 +1926,8 @@
       "path": "reference/src/lib/validation.ts",
       "role": "reference-solution",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "reference/tests/repro.mjs",
@@ -1800,8 +1947,22 @@
       "path": "scripts/build-manifest.mjs",
       "role": "repo-tooling",
       "license": "MIT",
-      "size": 5567,
-      "sha256": "4004abae5382d9e3a88c4b567eea696edd87d0ec7c73452e56445b8249df21d2"
+      "size": 6058,
+      "sha256": "0bc09229fb0db4ebced6bf1d6dcc1f33696823b22bf6781440875230476a5f53"
+    },
+    {
+      "path": "scripts/offline-matrix.mjs",
+      "role": "repo-tooling",
+      "license": "MIT",
+      "size": 3601,
+      "sha256": "59dbe37992f7734d0a4db13342d4d62130663e167684dc1944122e677a92f629"
+    },
+    {
+      "path": "scripts/offline-selftest.mjs",
+      "role": "repo-tooling",
+      "license": "MIT",
+      "size": 14284,
+      "sha256": "9d1fc11ee685bfc71814748c421c59fbd1cbc2406779de8144d6c11027c017b5"
     },
     {
       "path": "variants/alt/.env.example",
@@ -1821,8 +1982,8 @@
       "path": "variants/alt/README.md",
       "role": "alternate-correct-implementation",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "variants/alt/REPORTS/01-editor.md",
@@ -1856,8 +2017,8 @@
       "path": "variants/alt/TASK.md",
       "role": "alternate-correct-implementation",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "variants/alt/data/schema.sql",
@@ -1891,8 +2052,8 @@
       "path": "variants/alt/package.json",
       "role": "alternate-correct-implementation",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "variants/alt/pnpm-lock.yaml",
@@ -1916,11 +2077,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "variants/alt/scripts/offline-selftest.mjs",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "variants/alt/src/actions/corrections.ts",
       "role": "alternate-correct-implementation",
       "license": "MIT",
-      "size": 11399,
-      "sha256": "2fc52e17279cb9473f44e6fe5c2bdf38d0273d9bef1ffaab77c50f97f7b77d23"
+      "size": 3666,
+      "sha256": "5238369efa76ff0c7eb1a4b53a0166ace36a0cbab7d7acd5662018f5c76f76a4"
     },
     {
       "path": "variants/alt/src/app/api/desk/logout/route.ts",
@@ -2049,6 +2217,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "variants/alt/src/lib/core.mjs",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 11560,
+      "sha256": "853ce51a760a73c2ebad09e467896fa3ed1b1be6882140bf0cef673d280027b7"
+    },
+    {
       "path": "variants/alt/src/lib/db.ts",
       "role": "alternate-correct-implementation",
       "license": "MIT",
@@ -2066,8 +2241,8 @@
       "path": "variants/alt/src/lib/public-data.ts",
       "role": "alternate-correct-implementation",
       "license": "MIT",
-      "size": 1690,
-      "sha256": "a1e5d3d22391e20cb13ca232a07f11da69116bece0762c9d348eadf5c7e50947"
+      "size": 1086,
+      "sha256": "6738cedbb49f892711d783fecd354efd7a3042f8126ec24773cf79e16969c209"
     },
     {
       "path": "variants/alt/src/lib/rows.ts",
@@ -2101,8 +2276,8 @@
       "path": "variants/alt/src/lib/validation.ts",
       "role": "alternate-correct-implementation",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "variants/alt/tests/repro.mjs",
@@ -2122,8 +2297,8 @@
       "path": "verifier/EXPECTED_MATRIX.md",
       "role": "verifier",
       "license": "CC BY 4.0",
-      "size": 2264,
-      "sha256": "36dc71376159a9f155833722cb6682758e9652d68f8b20422ee365b44224fc20"
+      "size": 3656,
+      "sha256": "66c451e301bf37118f7b71c0026c714c00d1ffdcc1f7ac86a1190fb0d8bb6450"
     },
     {
       "path": "verifier/INDEPENDENT_REVIEW.md",
@@ -2136,8 +2311,8 @@
       "path": "verifier/README.md",
       "role": "verifier",
       "license": "CC BY 4.0",
-      "size": 6647,
-      "sha256": "2790ac831113b4ffffd4ae7390333ce8595838c510a18591258db968281e8ba0"
+      "size": 8128,
+      "sha256": "4cbdeafc676983b1bbaa1fac86e9715f8e864f44c6e9e7cc89be9e6bf2163d20"
     },
     {
       "path": "verifier/lib/harness.mjs",
@@ -2192,8 +2367,8 @@
       "path": "workspace/README.md",
       "role": "initial-buggy-workspace",
       "license": "CC BY 4.0",
-      "size": 1652,
-      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+      "size": 2180,
+      "sha256": "d923f4f3d3d1af75b881f0dde435b2a8b11b81f7f380ed9a09992a2f62d9cf56"
     },
     {
       "path": "workspace/REPORTS/01-editor.md",
@@ -2227,8 +2402,8 @@
       "path": "workspace/TASK.md",
       "role": "initial-buggy-workspace",
       "license": "CC BY 4.0",
-      "size": 8269,
-      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+      "size": 9250,
+      "sha256": "5177fdfb15465ae4933e847beb88d13077d690ed58ff29e518b2d510167b6763"
     },
     {
       "path": "workspace/data/schema.sql",
@@ -2262,8 +2437,8 @@
       "path": "workspace/package.json",
       "role": "initial-buggy-workspace",
       "license": "CC BY 4.0",
-      "size": 700,
-      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+      "size": 757,
+      "sha256": "cc6093081be140c3baf4b622a26ea896179f765e375d6560283f9ff453cee5f4"
     },
     {
       "path": "workspace/pnpm-lock.yaml",
@@ -2287,11 +2462,18 @@
       "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
     },
     {
+      "path": "workspace/scripts/offline-selftest.mjs",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 14087,
+      "sha256": "bb78ac4a2e83acd0ab77da181d0c010728b611e67e5576af67147a034233511c"
+    },
+    {
       "path": "workspace/src/actions/corrections.ts",
       "role": "initial-buggy-workspace",
       "license": "MIT",
-      "size": 8586,
-      "sha256": "9c40a08a1ee4ffc749da70973609ff631e3274689b81dfcdffde5fa7e3d6663e"
+      "size": 3660,
+      "sha256": "3882a94331edd29e42db31628d76ded4c83cbb92d572d91f3cf20b90ab5b9a47"
     },
     {
       "path": "workspace/src/app/api/desk/logout/route.ts",
@@ -2420,6 +2602,13 @@
       "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
     },
     {
+      "path": "workspace/src/lib/core.mjs",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 9726,
+      "sha256": "8eeb8b1a98ed536d90bd306f3280f72154a24f6b9e9444507d2c523481ceca77"
+    },
+    {
       "path": "workspace/src/lib/db.ts",
       "role": "initial-buggy-workspace",
       "license": "MIT",
@@ -2437,8 +2626,8 @@
       "path": "workspace/src/lib/public-data.ts",
       "role": "initial-buggy-workspace",
       "license": "MIT",
-      "size": 1597,
-      "sha256": "a8d74934dba81e3f8e8125621acf04ce50c75435e8c5a0240436d3becb4f0009"
+      "size": 1290,
+      "sha256": "aa5967739a2088d165dd3819cd39f7575b24d6e7d1c64c5e51c6fab7f83754be"
     },
     {
       "path": "workspace/src/lib/rows.ts",
@@ -2472,8 +2661,8 @@
       "path": "workspace/src/lib/validation.ts",
       "role": "initial-buggy-workspace",
       "license": "MIT",
-      "size": 1502,
-      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+      "size": 255,
+      "sha256": "8f1cd1e47f73d58b8d45960f0285e7b8b8396a5849b537c125b883bac8ee4c08"
     },
     {
       "path": "workspace/tests/repro.mjs",

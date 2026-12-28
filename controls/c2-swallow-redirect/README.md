@@ -12,6 +12,7 @@ pnpm db:reset
 pnpm build
 pnpm start -- -p 4310
 pnpm test:repro
+node scripts/offline-selftest.mjs   # 离线自测：仅 Node 22 内置模块，无需 npm 网络/构建/HTTP 服务
 ```
 
 - 公开栏：`/corrections`、`/corrections/<slug>`
@@ -25,7 +26,9 @@ pnpm test:repro
 - `src/lib/` 数据层、会话、校验、公开缓存与种子数据读取。
 - `data/schema.sql`、`data/seed.json`：SQLite 结构与合成种子。
 - `scripts/db-reset.mjs`：重建数据库。
-- `tests/repro.mjs`：生产模式黑盒复现测试。
+- `tests/repro.mjs`：生产模式黑盒复现测试（需依赖与构建）。
+- `src/lib/core.mjs`：零第三方依赖的存储层核心（公开查询、发布/修订/撤回、新建/保存草稿），Server Actions 与离线自测共用。
+- `scripts/offline-selftest.mjs`：离线自测（Node 22 内置模块直接加载 `core.mjs` 与 `node:sqlite`，不访问 npm 网络、不构建、不启动服务）；初始工程预期失败，参考解全部通过。
 - `TASK.md`：任务说明与公开契约；`REPORTS/`：四份缺陷反馈。
 
 ## 说明

@@ -1,8 +1,8 @@
 [harness] 复用依赖: E:\AI接单\Clawhunt\delivery\work\19454\repo\workspace\node_modules
-[verifier] temp project: E:\Temp\xiangwei-verify-q8YTUQ
+[verifier] temp project: E:\Temp\xiangwei-verify-WdGqxa
 [harness] pnpm run build ...
 [harness] pnpm run db:reset ...
-[verifier] production server: http://127.0.0.1:49965
+[verifier] production server: http://127.0.0.1:51251
 PASS  V1-build-and-boot  生产模式独立构建并启动，健康检查与种子数据就绪
 FAIL  V2-anonymous-visibility  匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC
         - 草稿详情 404 :: status=200
@@ -34,5 +34,5 @@ rubric: 巷尾更正台 · Next.js 全栈缺陷修复评分表
   [ ] R9 回归：新建草稿、保存草稿仍为草稿  0/7
 score: 68/100  passed: false
 report: E:\AI接单\Clawhunt\delivery\work\19454\repo\evidence\matrix\controls__c3-unfiltered-detail.json
-(node:5072) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:56804) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
