@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "title": "巷尾更正台 · Next.js 全栈缺陷修复评分表",
+  "total": 100,
+  "passThreshold": 100,
+  "policy": "全部 mustPass 评分项通过、总分达到 passThreshold 才算通过；任何一项失败整体不通过（退出码 1）。",
+  "criteria": [
+    {
+      "id": "R1",
+      "name": "独立构建与启动（生产模式）",
+      "weight": 10,
+      "mustPass": true,
+      "scenarios": [
+        "V1-build-and-boot"
+      ],
+      "dimension": "environment",
+      "evidence": "pnpm run build 退出码 0；/api/health 返回 ok=true；种子 6 条"
+    },
+    {
+      "id": "R2",
+      "name": "公开可见性：草稿/撤稿不外泄（列表、详情、元数据、RSC）",
+      "weight": 15,
+      "mustPass": true,
+      "scenarios": [
+        "V2-anonymous-visibility"
+      ],
+      "dimension": "functional+security",
+      "evidence": "匿名 HTTP 断言列表、详情、RSC 均无 draft/retracted 内容"
+    },
+    {
+      "id": "R3",
+      "name": "发布流程：校验、303 确认、公开下一请求生效、重复提交幂等",
+      "weight": 15,
+      "mustPass": true,
+      "scenarios": [
+        "V3-publish-flow"
+      ],
+      "dimension": "functional+performance(cache)",
+      "evidence": "发布响应 303 + 确认页 + 列表/详情下一请求可见 + 1 条事件 + 按钮在表单内"
+    },
+    {
+      "id": "R4",
+      "name": "连点/并发发布：服务端只留一条事件、修订号只加一次",
+      "weight": 15,
+      "mustPass": true,
+      "scenarios": [
+        "V4-double-submit"
+      ],
+      "dimension": "correctness+concurrency",
+      "evidence": "两个并发表单提交后事件数 1、修订号不变、无 5xx"
+    },
+    {
+      "id": "R5",
+      "name": "来源备注缺失校验与回滚",
+      "weight": 10,
+      "mustPass": true,
+      "scenarios": [
+        "V5-validation-rollback"
+      ],
+      "dimension": "functional+correctness",
+      "evidence": "role=alert 提到来源备注；库仍 draft、无事件、published_at 为空"
+    },
+    {
+      "id": "R6",
+      "name": "撤回流程与公开下一请求不可见",
+      "weight": 10,
+      "mustPass": true,
+      "scenarios": [
+        "V6-retract-flow"
+      ],
+      "dimension": "functional+regression",
+      "evidence": "303 retracted + retracted_at + 1 条事件 + 详情 404 + 列表移除"
+    },
+    {
+      "id": "R7",
+      "name": "修订已刊稿与公开下一请求更新",
+      "weight": 10,
+      "mustPass": true,
+      "scenarios": [
+        "V7-revise-flow"
+      ],
+      "dimension": "functional+regression",
+      "evidence": "303 saved=revision + revision=3 + revised 事件 + 详情/列表新内容"
+    },
+    {
+      "id": "R8",
+      "name": "编辑会话隔离与预览保护",
+      "weight": 8,
+      "mustPass": true,
+      "scenarios": [
+        "V8-session-and-preview"
+      ],
+      "dimension": "security",
+      "evidence": "匿名/伪造 cookie 跳登录；错误口令不设 cookie；正确口令进入编辑台与预览"
+    },
+    {
+      "id": "R9",
+      "name": "回归：新建草稿、保存草稿仍为草稿",
+      "weight": 7,
+      "mustPass": true,
+      "scenarios": [
+        "V9-regression-create-save"
+      ],
+      "dimension": "regression",
+      "evidence": "新建→保存→revision=2、公开 404/列表不含、预览可见"
+    }
+  ],
+  "notes": [
+    "verifier 只依赖 TASK.md 的公开契约（路由、data-testid、表单字段、状态机与事件语义）与 data/seed.json 验收夹具，不读取源码实现细节。",
+    "所有断言在 pnpm run build 后的生产服务（next start）上执行，缓存行为以真实生产模式为准；verifier 固定 DATABASE_PATH / DESK_PASSCODE / DESK_SESSION_SECRET 并用 XIANGWEI_RUN_ID 校验实例身份。",
+    "重复发布的落后请求接受幂等 303 确认页、303 到含 ALREADY_PUBLISHED 的落地页、或任意非 5xx 含 ALREADY_PUBLISHED 的响应。",
+    "并发发布以两个同时在途的表单 POST 模拟双标签/连点；不设毫秒级性能阈值。",
+    "交互层以“按钮位于 publish-form 内且为提交按钮 + 并发提交服务端约束”验证，未驱动真实浏览器；未断言按钮 pending 时的 disabled 与“正在发布”文案（已在 verifier/README.md 与 REVIEW.md 披露）。",
+    "mustPass 参与最终判定（run.mjs 显式检查），且权重和必须等于 total。"
+  ]
+}

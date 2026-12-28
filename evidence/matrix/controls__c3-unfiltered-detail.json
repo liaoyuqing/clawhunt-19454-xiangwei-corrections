@@ -1,0 +1,829 @@
+{
+  "tool": "xiangwei-corrections-verifier",
+  "rubricVersion": 1,
+  "startedAt": "2026-12-28T17:03:23.061Z",
+  "root": "E:\\AI接单\\Clawhunt\\delivery\\work\\19454\\repo\\controls\\c3-unfiltered-detail",
+  "passcode": "xiangwei-desk-demo",
+  "build": {
+    "status": 0,
+    "tail": " ƒ /desk/login                            138 B         103 kB\n├ ƒ /desk/new                              176 B         106 kB\n└ ƒ /desk/preview/[id]                     176 B         106 kB\n+ First Load JS shared by all             103 kB\n  ├ chunks/520-fd1327f5c7560097.js       46.4 kB\n  ├ chunks/b78425d4-13173802a2ac3e01.js  54.2 kB\n  └ other shared chunks (total)          1.91 kB\n\n\n○  (Static)   prerendered as static content\nƒ  (Dynamic)  server-rendered on demand\n\n$ next build\n(node:28844) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:53372) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:12536) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26288) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:2944) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36724) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  "scenarios": [
+    {
+      "id": "V1-build-and-boot",
+      "title": "生产模式独立构建并启动，健康检查与种子数据就绪",
+      "ok": true,
+      "checks": [
+        {
+          "name": "next build 退出码 0",
+          "ok": true,
+          "detail": "exit=0 te is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36724) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+        },
+        {
+          "name": "/api/health 200 且 ok=true",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "种子数据 6 条",
+          "ok": true,
+          "detail": "rows=6"
+        }
+      ]
+    },
+    {
+      "id": "V2-anonymous-visibility",
+      "title": "匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC",
+      "ok": false,
+      "checks": [
+        {
+          "name": "公开列表 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "公开列表含两篇已刊出稿",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "公开列表不含未刊草稿",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "公开列表不含无来源草稿",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "公开列表不含已撤稿",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "公开列表不含草稿 slug",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "列表 RSC 不泄漏草稿/撤稿",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "草稿详情 404",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "草稿详情不泄漏正文/标题",
+          "ok": false,
+          "detail": ""
+        },
+        {
+          "name": "RSC 请求不泄漏草稿",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "已撤稿详情 404",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "已撤稿不泄漏正文/标题",
+          "ok": false,
+          "detail": ""
+        },
+        {
+          "name": "RSC 请求不泄漏已撤稿",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "不存在 slug 404",
+          "ok": true,
+          "detail": "status=404"
+        },
+        {
+          "name": "已刊出详情 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "已刊出详情：h1 标题正确",
+          "ok": true,
+          "detail": "h1=更正：12 月 18 日 11 路末班车时刻写错"
+        },
+        {
+          "name": "已刊出详情：publish-state 以 已刊出 开头",
+          "ok": true,
+          "detail": "text=已刊出 · 第 1 次修订"
+        },
+        {
+          "name": "已刊出详情：publish-state 含修订号",
+          "ok": true,
+          "detail": "text=已刊出 · 第 1 次修订"
+        },
+        {
+          "name": "已刊出详情：correction-body 含正文",
+          "ok": true,
+          "detail": "text=本报 12 月 18 日第 3 版《夜归人：末班公交延时之后》一文，将 11 路末班车发车时间误写为 23 时 40 分"
+        },
+        {
+          "name": "已刊出详情：correction-source 含来源",
+          "ok": true,
+          "detail": "text=依据：公交一公司值班调度 12 月 19 日答复记录（合成档案 XW-2026-1219-03）。"
+        }
+      ]
+    },
+    {
+      "id": "V3-publish-flow",
+      "title": "发布草稿：校验来源、303 确认跳转、公开立即生效、重复提交幂等",
+      "ok": true,
+      "checks": [
+        {
+          "name": "种子草稿存在",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "草稿编辑页 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "存在 publish-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "发布按钮位于 publish-form 内",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "发布按钮类型为提交（显式 submit 或缺省）",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "发布响应 303（不是 200 报错页）",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "303 指向 /desk?published=<slug>",
+          "ok": true,
+          "detail": "location=/desk?published=2026-12-20-river-fog"
+        },
+        {
+          "name": "库内状态 published",
+          "ok": true,
+          "detail": "status=published"
+        },
+        {
+          "name": "published_at 非空",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "恰好一条 published 事件",
+          "ok": true,
+          "detail": "count=1"
+        },
+        {
+          "name": "确认页提示可见且含标题",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "发布后下一请求详情 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "发布后详情：h1 标题正确",
+          "ok": true,
+          "detail": "h1=更正：河面雾天轮渡停航通知的生效日期写错"
+        },
+        {
+          "name": "发布后详情：publish-state 以 已刊出 开头",
+          "ok": true,
+          "detail": "text=已刊出 · 第 1 次修订"
+        },
+        {
+          "name": "发布后详情：publish-state 含修订号",
+          "ok": true,
+          "detail": "text=已刊出 · 第 1 次修订"
+        },
+        {
+          "name": "发布后详情：correction-body 含正文",
+          "ok": true,
+          "detail": "text=本报 12 月 20 日《雾锁河面：轮渡临时停航半日》一文，将停航通知的生效日期误写为 12 月 21 日。经向虚构的“"
+        },
+        {
+          "name": "发布后详情：correction-source 含来源",
+          "ok": true,
+          "detail": "text=依据：河岸轮渡站 12 月 20 日电话记录（合成档案 XW-2026-1220-11）。"
+        },
+        {
+          "name": "发布后下一请求列表含新标题",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "重复提交：幂等确认页或 ALREADY_PUBLISHED 提示",
+          "ok": true,
+          "detail": "status=303 location=/desk?published=2026-12-20-river-fog"
+        },
+        {
+          "name": "重复提交不新增事件",
+          "ok": true,
+          "detail": "count=1"
+        },
+        {
+          "name": "重复提交不改修订号",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "V4-double-submit",
+      "title": "并发双击发布：同一修订只留一条事件，修订号只加一次",
+      "ok": true,
+      "checks": [
+        {
+          "name": "种子草稿存在",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "存在 publish-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "无 5xx 响应",
+          "ok": true,
+          "detail": "statuses=303,303"
+        },
+        {
+          "name": "至少一个请求到达确认页",
+          "ok": true,
+          "detail": "statuses=303,303"
+        },
+        {
+          "name": "每个响应均为确认页或 ALREADY_PUBLISHED 提示",
+          "ok": true,
+          "detail": "statuses=303,303"
+        },
+        {
+          "name": "库内状态 published",
+          "ok": true,
+          "detail": "status=published"
+        },
+        {
+          "name": "恰好一条 published 事件",
+          "ok": true,
+          "detail": "count=1"
+        },
+        {
+          "name": "修订号未被多加",
+          "ok": true,
+          "detail": "before=1 after=1"
+        },
+        {
+          "name": "并发发布后详情 200 且已刊出",
+          "ok": true,
+          "detail": "status=200"
+        }
+      ]
+    },
+    {
+      "id": "V5-validation-rollback",
+      "title": "来源备注缺失：拒绝发布、完整回滚、role=alert；补填来源后可成功发布",
+      "ok": true,
+      "checks": [
+        {
+          "name": "种子草稿存在且无来源备注",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "存在 publish-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "校验失败响应非 5xx 且含 role=alert",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "错误说明为中文且点明来源/必填",
+          "ok": true,
+          "detail": "alert=来源备注不能为空：请写明更正依据。"
+        },
+        {
+          "name": "数据库仍为草稿",
+          "ok": true,
+          "detail": "status=draft"
+        },
+        {
+          "name": "published_at 仍为空",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "未写入发布事件",
+          "ok": true,
+          "detail": "count=0"
+        },
+        {
+          "name": "回滚后 revision 不变",
+          "ok": true,
+          "detail": "1 -> 1"
+        },
+        {
+          "name": "回滚后 updated_at 不变",
+          "ok": true,
+          "detail": "2026-12-21T09:30:00.000Z -> 2026-12-21T09:30:00.000Z"
+        },
+        {
+          "name": "回滚后修订快照数不变",
+          "ok": true,
+          "detail": "1 -> 1"
+        },
+        {
+          "name": "回滚后事件总数不变",
+          "ok": true,
+          "detail": "0 -> 0"
+        },
+        {
+          "name": "补填来源前 publish-form 仍存在",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "补填来源后发布响应 303",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "补填来源后跳转确认页",
+          "ok": true,
+          "detail": "location=/desk?published=2026-12-21-crossword-answer"
+        },
+        {
+          "name": "补填来源后状态 published 且来源入库",
+          "ok": true,
+          "detail": "status=published"
+        },
+        {
+          "name": "补填来源后恰好一条 published 事件",
+          "ok": true,
+          "detail": "count=1"
+        }
+      ]
+    },
+    {
+      "id": "V6-retract-flow",
+      "title": "撤回已刊稿：303 确认、公开下一请求 404、列表移除、一条事件",
+      "ok": false,
+      "checks": [
+        {
+          "name": "种子已刊稿存在",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "撤回前公开详情 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "存在 retract-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "撤回响应 303",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "303 指向 /desk?retracted=<slug>",
+          "ok": true,
+          "detail": "location=/desk?retracted=2026-12-18-lane-bus"
+        },
+        {
+          "name": "撤回确认页提示可见且含 slug",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "库内状态 retracted",
+          "ok": true,
+          "detail": "status=retracted"
+        },
+        {
+          "name": "retracted_at 非空",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "恰好一条 retracted 事件",
+          "ok": true,
+          "detail": "count=1"
+        },
+        {
+          "name": "撤回后下一请求详情 404",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "撤回后不泄漏正文",
+          "ok": false,
+          "detail": ""
+        },
+        {
+          "name": "撤回后下一请求列表移除",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "V7-revise-flow",
+      "title": "修订已刊稿：303 保存确认、公开列表/详情下一请求更新、修订号+1",
+      "ok": true,
+      "checks": [
+        {
+          "name": "种子已刊稿存在且为第 2 次修订",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "修订前详情显示第 2 次修订",
+          "ok": true,
+          "detail": "status=200 state=已刊出 · 第 2 次修订"
+        },
+        {
+          "name": "存在 revise-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "修订响应 303",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "303 指向该草稿/更正编辑页",
+          "ok": true,
+          "detail": "location=/desk/2/edit?saved=revision"
+        },
+        {
+          "name": "revision = 3",
+          "ok": true,
+          "detail": "revision=3"
+        },
+        {
+          "name": "写入 revision 3 的 revised 事件",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "修订快照 3 条",
+          "ok": true,
+          "detail": "rows=3"
+        },
+        {
+          "name": "修订后下一请求详情 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "修订后详情：h1 标题正确",
+          "ok": true,
+          "detail": "h1=更正：码头夜市摊位数量与营业时间两处失实（verifier 修订）"
+        },
+        {
+          "name": "修订后详情：publish-state 以 已刊出 开头",
+          "ok": true,
+          "detail": "text=已刊出 · 第 3 次修订"
+        },
+        {
+          "name": "修订后详情：publish-state 含修订号",
+          "ok": true,
+          "detail": "text=已刊出 · 第 3 次修订"
+        },
+        {
+          "name": "修订后详情：correction-body 含正文",
+          "ok": true,
+          "detail": "text=本报 12 月 19 日《码头夜市搬到桥下之后》一文，将夜市摊位数量误写为 86 个、营业结束时间误写为 23 时。经向"
+        },
+        {
+          "name": "修订后详情：correction-source 含来源",
+          "ok": true,
+          "detail": "text=依据：码头街道夜市管理办 12 月 20 日书面答复（合成档案 XW-2026-1220-07）。"
+        },
+        {
+          "name": "下一下请求列表显示新标题",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "V8-session-and-preview",
+      "title": "编辑台/预览/提交受签名会话保护，错误口令不发 cookie，退出清除 cookie",
+      "ok": true,
+      "checks": [
+        {
+          "name": "匿名 /desk 跳登录",
+          "ok": true,
+          "detail": "status=307 location=/desk/login"
+        },
+        {
+          "name": "匿名 /desk/new 跳登录",
+          "ok": true,
+          "detail": "status=307 location=/desk/login"
+        },
+        {
+          "name": "匿名 /desk/4/edit 跳登录",
+          "ok": true,
+          "detail": "status=307 location=/desk/login"
+        },
+        {
+          "name": "匿名 /desk/preview/4 跳登录",
+          "ok": true,
+          "detail": "status=307 location=/desk/login"
+        },
+        {
+          "name": "匿名预览不泄漏正文",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "伪造会话跳登录",
+          "ok": true,
+          "detail": "status=307"
+        },
+        {
+          "name": "匿名提交发布被拦截",
+          "ok": true,
+          "detail": "status=303 location=/desk/login"
+        },
+        {
+          "name": "匿名提交不改库",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "错误口令跳 /desk/login?error=1",
+          "ok": true,
+          "detail": "status=303 location=http://localhost:49965/desk/login?error=1"
+        },
+        {
+          "name": "错误口令不设置会话 cookie",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "正确口令 303 到 /desk 且设置 cookie",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "登录后编辑台 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "登录后预览 200 且 banner/正文可见",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "已撤稿仍可编辑预览且标明已撤回",
+          "ok": true,
+          "detail": "status=200 banner=编辑预览（仅值班编辑可见）· 当前状态： 已撤回 · 第 1 次修订"
+        },
+        {
+          "name": "退出登录清除会话 cookie",
+          "ok": true,
+          "detail": "status=303"
+        }
+      ]
+    },
+    {
+      "id": "V9-regression-create-save",
+      "title": "回归：新建草稿（显式/自动 slug、重名拦截）、保存草稿仍为草稿且公开不可见",
+      "ok": false,
+      "checks": [
+        {
+          "name": "匿名公开列表仍 200",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "登录后公开列表仍 200",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "新建页 200",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "存在 create-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "创建草稿 303",
+          "ok": true,
+          "detail": "status=303"
+        },
+        {
+          "name": "303 指向新草稿编辑页",
+          "ok": true,
+          "detail": "location=/desk/7/edit?saved=created"
+        },
+        {
+          "name": "存在 edit-form",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "保存草稿 303 回到编辑页",
+          "ok": true,
+          "detail": "status=303 location=/desk/7/edit?saved=draft"
+        },
+        {
+          "name": "仍为草稿",
+          "ok": true,
+          "detail": "status=draft"
+        },
+        {
+          "name": "修订号 2",
+          "ok": true,
+          "detail": "revision=2"
+        },
+        {
+          "name": "修订快照 2 条",
+          "ok": true,
+          "detail": "rows=2"
+        },
+        {
+          "name": "无发布事件",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "新草稿公开 404",
+          "ok": false,
+          "detail": "status=200"
+        },
+        {
+          "name": "新草稿不在公开列表",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "编辑预览可见已保存草稿",
+          "ok": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "自动 slug 创建 303 到编辑页",
+          "ok": true,
+          "detail": "status=303 location=/desk/8/edit?saved=created"
+        },
+        {
+          "name": "自动生成的 slug 非空且格式合法",
+          "ok": true,
+          "detail": "slug=gengzheng-my7j2yyg-ozusva"
+        },
+        {
+          "name": "重名 slug 被拒绝并提示",
+          "ok": true,
+          "detail": "status=303 location=/desk/new?error=SLUG_TAKEN"
+        },
+        {
+          "name": "重名 slug 未新增记录",
+          "ok": true,
+          "detail": "before=8 after=8"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "R1",
+      "name": "独立构建与启动（生产模式）",
+      "weight": 10,
+      "earned": 10,
+      "ok": true,
+      "scenarios": [
+        "V1-build-and-boot"
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "公开可见性：草稿/撤稿不外泄（列表、详情、元数据、RSC）",
+      "weight": 15,
+      "earned": 0,
+      "ok": false,
+      "scenarios": [
+        "V2-anonymous-visibility"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "发布流程：校验、303 确认、公开下一请求生效、重复提交幂等",
+      "weight": 15,
+      "earned": 15,
+      "ok": true,
+      "scenarios": [
+        "V3-publish-flow"
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "连点/并发发布：服务端只留一条事件、修订号只加一次",
+      "weight": 15,
+      "earned": 15,
+      "ok": true,
+      "scenarios": [
+        "V4-double-submit"
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "来源备注缺失校验与回滚",
+      "weight": 10,
+      "earned": 10,
+      "ok": true,
+      "scenarios": [
+        "V5-validation-rollback"
+      ]
+    },
+    {
+      "id": "R6",
+      "name": "撤回流程与公开下一请求不可见",
+      "weight": 10,
+      "earned": 0,
+      "ok": false,
+      "scenarios": [
+        "V6-retract-flow"
+      ]
+    },
+    {
+      "id": "R7",
+      "name": "修订已刊稿与公开下一请求更新",
+      "weight": 10,
+      "earned": 10,
+      "ok": true,
+      "scenarios": [
+        "V7-revise-flow"
+      ]
+    },
+    {
+      "id": "R8",
+      "name": "编辑会话隔离与预览保护",
+      "weight": 8,
+      "earned": 8,
+      "ok": true,
+      "scenarios": [
+        "V8-session-and-preview"
+      ]
+    },
+    {
+      "id": "R9",
+      "name": "回归：新建草稿、保存草稿仍为草稿",
+      "weight": 7,
+      "earned": 0,
+      "ok": false,
+      "scenarios": [
+        "V9-regression-create-save"
+      ]
+    }
+  ],
+  "score": 68,
+  "passed": false,
+  "error": null,
+  "environment": {
+    "node": "v22.22.2",
+    "databasePathPinned": "data/corrections.db",
+    "passcodePinned": true
+  },
+  "mustPassOk": false,
+  "rubricWeightSum": 100,
+  "finishedAt": "2026-12-28T17:05:27.358Z"
+}

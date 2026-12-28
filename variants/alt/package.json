@@ -1,0 +1,28 @@
+{
+  "name": "xiangwei-corrections",
+  "version": "1.0.0",
+  "private": true,
+  "description": "巷尾更正台：虚构晚报的更正编发台（Next.js 全栈缺陷修复练习工程）",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:reset": "node scripts/db-reset.mjs",
+    "test:repro": "node tests/repro.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

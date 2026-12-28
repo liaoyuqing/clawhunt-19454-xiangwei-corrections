@@ -1,0 +1,2486 @@
+{
+  "name": "xiangwei-corrections-task-package",
+  "order": "ClawHunt 19454",
+  "title": "巷尾更正台 · Next.js 全栈缺陷修复题包",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-28T17:21:46.383Z",
+  "generator": "scripts/build-manifest.mjs",
+  "note": "逐文件 SHA-256；不含 manifest.json 自身，也不含 node_modules/.next/本地数据库/临时日志。",
+  "totals": {
+    "files": 353,
+    "bytes": 1219180
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 319,
+      "sha256": "167c192635d12cb102dbc936240704a1fa3fd57b47638191444564e17a3029d3"
+    },
+    {
+      "path": "LICENSE",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 1127,
+      "sha256": "9f5f230e984fa8779d51b363b0e16848c6ec6227fff1d9457fa43d95dd64f8f4"
+    },
+    {
+      "path": "LICENSE-DOCS.md",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 1841,
+      "sha256": "d8ed132a0f78989a7c07c3580f80c00d7ef4d757348ca3d415319af638439797"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 3186,
+      "sha256": "5043cb1adbbf40e7ea79b534348e5ed9994fa79f01be0e753350f7a0e0b4badb"
+    },
+    {
+      "path": "README.md",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 8220,
+      "sha256": "cac1e3dca708d0f0e42626dcf2f65231930d6b4634794f27b00642f201dca0b0"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "role": "package-doc-or-meta",
+      "license": "CC BY 4.0",
+      "size": 3362,
+      "sha256": "89c4d4bced094a7084bedae5c63ad6eaec76600f6c675ac3b77c323e1e880ff4"
+    },
+    {
+      "path": "controls/c1-list-tag-only/.env.example",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "controls/c1-list-tag-only/.gitignore",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "controls/c1-list-tag-only/README.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "controls/c1-list-tag-only/REPORTS/01-editor.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "controls/c1-list-tag-only/REPORTS/02-proofreader.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "controls/c1-list-tag-only/REPORTS/03-reader.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "controls/c1-list-tag-only/REPORTS/04-duty-log.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "controls/c1-list-tag-only/TASK.md",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "controls/c1-list-tag-only/data/schema.sql",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "controls/c1-list-tag-only/data/seed.json",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "controls/c1-list-tag-only/next-env.d.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "controls/c1-list-tag-only/next.config.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "controls/c1-list-tag-only/package.json",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "controls/c1-list-tag-only/pnpm-lock.yaml",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "controls/c1-list-tag-only/pnpm-workspace.yaml",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "controls/c1-list-tag-only/scripts/db-reset.mjs",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/actions/corrections.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 11281,
+      "sha256": "ed93d891d748a38fff3f8ffb3e1a80381e30044171e967157b4959a6c828d85b"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/api/desk/logout/route.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/api/desk/session/route.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/api/health/route.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/corrections/[slug]/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/corrections/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/(protected)/layout.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/(protected)/new/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/(protected)/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/desk/login/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/globals.css",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/layout.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/not-found.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/app/page.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/components/PublishButton.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/components/PublishForm.tsx",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/action-state.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/db.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/desk-data.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/public-data.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1777,
+      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/rows.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/seed.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/session.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/types.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "controls/c1-list-tag-only/src/lib/validation.ts",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "controls/c1-list-tag-only/tests/repro.mjs",
+      "role": "control-c1-list-tag-only",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "controls/c1-list-tag-only/tsconfig.json",
+      "role": "control-c1-list-tag-only",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/.env.example",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/.gitignore",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/README.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/REPORTS/01-editor.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/REPORTS/02-proofreader.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/REPORTS/03-reader.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/REPORTS/04-duty-log.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/TASK.md",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/data/schema.sql",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/data/seed.json",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/next-env.d.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/next.config.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/package.json",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/pnpm-lock.yaml",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/pnpm-workspace.yaml",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/scripts/db-reset.mjs",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/actions/corrections.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 11424,
+      "sha256": "bea00157915e803d877e4d3bf972b80cb67e8d7cf01274c33ffd1a4fe94f6d21"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/api/desk/logout/route.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/api/desk/session/route.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/api/health/route.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/corrections/[slug]/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/corrections/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/(protected)/layout.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/(protected)/new/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/(protected)/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/desk/login/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/globals.css",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/layout.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/not-found.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/app/page.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/components/PublishButton.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/components/PublishForm.tsx",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/action-state.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/db.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/desk-data.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/public-data.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1777,
+      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/rows.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/seed.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/session.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/types.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/src/lib/validation.ts",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/tests/repro.mjs",
+      "role": "control-c2-swallow-redirect",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "controls/c2-swallow-redirect/tsconfig.json",
+      "role": "control-c2-swallow-redirect",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/.env.example",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/.gitignore",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/README.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/REPORTS/01-editor.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/REPORTS/02-proofreader.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/REPORTS/03-reader.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/REPORTS/04-duty-log.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/TASK.md",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/data/schema.sql",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/data/seed.json",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/next-env.d.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/next.config.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/package.json",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/pnpm-lock.yaml",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/pnpm-workspace.yaml",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/scripts/db-reset.mjs",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/actions/corrections.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 11251,
+      "sha256": "88ce60d5bdfcd5283918029037aed2d4a3345c122812af6a6d7146b0527b3370"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/api/desk/logout/route.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/api/desk/session/route.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/api/health/route.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/corrections/[slug]/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/corrections/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/(protected)/layout.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/(protected)/new/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/(protected)/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/desk/login/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/globals.css",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/layout.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/not-found.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/app/page.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/components/PublishButton.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/components/PublishForm.tsx",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/action-state.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/db.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/desk-data.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/public-data.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1751,
+      "sha256": "d52bc676da002cb68ca94337bc4671043dafeabb31eaa4beb7b8ef7363062e63"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/rows.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/seed.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/session.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/types.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/src/lib/validation.ts",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/tests/repro.mjs",
+      "role": "control-c3-unfiltered-detail",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "controls/c3-unfiltered-detail/tsconfig.json",
+      "role": "control-c3-unfiltered-detail",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "controls/c4-button-only/.env.example",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "controls/c4-button-only/.gitignore",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "controls/c4-button-only/README.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "controls/c4-button-only/REPORTS/01-editor.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "controls/c4-button-only/REPORTS/02-proofreader.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "controls/c4-button-only/REPORTS/03-reader.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "controls/c4-button-only/REPORTS/04-duty-log.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "controls/c4-button-only/TASK.md",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "controls/c4-button-only/data/schema.sql",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "controls/c4-button-only/data/seed.json",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "controls/c4-button-only/next-env.d.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "controls/c4-button-only/next.config.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "controls/c4-button-only/package.json",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "controls/c4-button-only/pnpm-lock.yaml",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "controls/c4-button-only/pnpm-workspace.yaml",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "controls/c4-button-only/scripts/db-reset.mjs",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "controls/c4-button-only/src/actions/corrections.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 9628,
+      "sha256": "8dc94094ac0a20f13e93a5e01313748ea097fe7a3ed45fce6437c10e0c306619"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/api/desk/logout/route.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/api/desk/session/route.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/api/health/route.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/corrections/[slug]/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/corrections/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/(protected)/layout.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/(protected)/new/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/(protected)/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/desk/login/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/globals.css",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/layout.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/not-found.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "controls/c4-button-only/src/app/page.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "controls/c4-button-only/src/components/PublishButton.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "controls/c4-button-only/src/components/PublishForm.tsx",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/action-state.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/db.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/desk-data.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/public-data.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1777,
+      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/rows.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/seed.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/session.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/types.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "controls/c4-button-only/src/lib/validation.ts",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "controls/c4-button-only/tests/repro.mjs",
+      "role": "control-c4-button-only",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "controls/c4-button-only/tsconfig.json",
+      "role": "control-c4-button-only",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "evidence/environment.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 100,
+      "sha256": "d5826227ce061fee930f5da70a51c63682abe181fdcc6d499036b6c076c2579e"
+    },
+    {
+      "path": "evidence/matrix-run.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 4074,
+      "sha256": "4c8e17f7925baffc5c9830b988f84ba6da90f8797ec592758bf1a5ec556304a4"
+    },
+    {
+      "path": "evidence/matrix/controls__c1-list-tag-only.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 23756,
+      "sha256": "761530bb492db38f616c55219602ff77f9f8b8400402086da913aa3dc538760d"
+    },
+    {
+      "path": "evidence/matrix/controls__c1-list-tag-only.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 3216,
+      "sha256": "b36583dd6c35d233c34503d4848cf2291af68e0f5b3618ce66d24080fd861ab7"
+    },
+    {
+      "path": "evidence/matrix/controls__c2-swallow-redirect.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24025,
+      "sha256": "2247e913ce8d86b2fe1b8f0332fa919de033879b0848b687c0bf99b313a6ece6"
+    },
+    {
+      "path": "evidence/matrix/controls__c2-swallow-redirect.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2640,
+      "sha256": "ba87b7afa9af9ce0eb3dffc6a4de08de15f1bf56f4b0816773573c0909b0a937"
+    },
+    {
+      "path": "evidence/matrix/controls__c3-unfiltered-detail.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24109,
+      "sha256": "30ed8bab1106ef454344de6f2166bdd8e01f0cba0fc4085bb1fc2152bf138ea3"
+    },
+    {
+      "path": "evidence/matrix/controls__c3-unfiltered-detail.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2673,
+      "sha256": "cf23b27931e2bade3e8016697c28c55ceacfc501357e38eb4113236839fadb4b"
+    },
+    {
+      "path": "evidence/matrix/controls__c4-button-only.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24094,
+      "sha256": "c547081b092dd867e64838d4db4cc560c2c7bf28205b55909002648adbec6daf"
+    },
+    {
+      "path": "evidence/matrix/controls__c4-button-only.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2358,
+      "sha256": "686f7394c363b580504d6782ae9ee1c7a4d9870328e48ae94d7bffc3bea595b2"
+    },
+    {
+      "path": "evidence/matrix/matrix-summary.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2729,
+      "sha256": "9af1e9a17c3565645a9d931148b29f6d84b8d48a2c216f184cc21c3759ea14bd"
+    },
+    {
+      "path": "evidence/matrix/reference.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24077,
+      "sha256": "9707bf99c28cc8c9892883499b6c6636f09c72569c404fa1cbe97c66c2f8f733"
+    },
+    {
+      "path": "evidence/matrix/reference.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2244,
+      "sha256": "62751ed4215d9e52a790de09cf0b0ddd4e6aca6bc19dd5b62074edd03bfaa88b"
+    },
+    {
+      "path": "evidence/matrix/variants__alt.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24078,
+      "sha256": "5973768dd77654b8e484651c7045eb90ea17bf9f971b3b1ce121fca8c4c4909e"
+    },
+    {
+      "path": "evidence/matrix/variants__alt.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2249,
+      "sha256": "5e9cf3b83cfd84fb54d64fc899c98dcf890af70c12a4108a0955be795b83f406"
+    },
+    {
+      "path": "evidence/matrix/workspace.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 23366,
+      "sha256": "7a119449b8be13ba940ad7de806834af4c308fe78315d83aa55afa863f2176ea"
+    },
+    {
+      "path": "evidence/matrix/workspace.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 4691,
+      "sha256": "d0faf395170d89df0cb99210628c1ebe14f2728f4ef2510a5ef03e02fe8b738f"
+    },
+    {
+      "path": "evidence/repro-reference.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 2638,
+      "sha256": "34ada31014f3d864d89880f20704ab8315ea550502fd1e10b94a0ebbdf0172f4"
+    },
+    {
+      "path": "evidence/repro-workspace.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 4714,
+      "sha256": "7c6bd6ea2671fa527855be79d28e4e1e2f6eaf6cf6eedc7662246c3c222bfcfb"
+    },
+    {
+      "path": "evidence/verifier-reference-standalone.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24074,
+      "sha256": "a1c0a914506ad79a567eea9457672dd32332f2afd91383eb10c0e262e5d93356"
+    },
+    {
+      "path": "evidence/verifier-reference-standalone.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 3576,
+      "sha256": "5b24d1ca363190525a33f9a89b277c89c93a8177003636dc6bfd31a80c57b355"
+    },
+    {
+      "path": "evidence/verifier-reference.json",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 24074,
+      "sha256": "f3cfa7320ebc4ecfca561cc08fc7addd4fbca97f5b943d9b3fd2544286c9066d"
+    },
+    {
+      "path": "evidence/verifier-reference.log",
+      "role": "evidence",
+      "license": "CC BY 4.0",
+      "size": 3592,
+      "sha256": "1a299790d2465c09f30b51d4bc1f6a4be04a47c43be114d1de8b8f4327023021"
+    },
+    {
+      "path": "reference/.env.example",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "reference/.gitignore",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "reference/README.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "reference/REPORTS/01-editor.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "reference/REPORTS/02-proofreader.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "reference/REPORTS/03-reader.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "reference/REPORTS/04-duty-log.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "reference/TASK.md",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "reference/data/schema.sql",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "reference/data/seed.json",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "reference/next-env.d.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "reference/next.config.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "reference/package.json",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "reference/pnpm-lock.yaml",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "reference/pnpm-workspace.yaml",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "reference/scripts/db-reset.mjs",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "reference/src/actions/corrections.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 11251,
+      "sha256": "88ce60d5bdfcd5283918029037aed2d4a3345c122812af6a6d7146b0527b3370"
+    },
+    {
+      "path": "reference/src/app/api/desk/logout/route.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "reference/src/app/api/desk/session/route.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "reference/src/app/api/health/route.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "reference/src/app/corrections/[slug]/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "reference/src/app/corrections/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "reference/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "reference/src/app/desk/(protected)/layout.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "reference/src/app/desk/(protected)/new/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "reference/src/app/desk/(protected)/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "reference/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "reference/src/app/desk/login/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "reference/src/app/globals.css",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "reference/src/app/layout.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "reference/src/app/not-found.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "reference/src/app/page.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "reference/src/components/PublishButton.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "reference/src/components/PublishForm.tsx",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "reference/src/lib/action-state.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "reference/src/lib/db.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "reference/src/lib/desk-data.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "reference/src/lib/public-data.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1777,
+      "sha256": "a190a881698210ed83a3fe074b6c0a675738dfa055a3ce02c05949f24e025512"
+    },
+    {
+      "path": "reference/src/lib/rows.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "reference/src/lib/seed.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "reference/src/lib/session.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "reference/src/lib/types.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "reference/src/lib/validation.ts",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "reference/tests/repro.mjs",
+      "role": "reference-solution",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "reference/tsconfig.json",
+      "role": "reference-solution",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "scripts/build-manifest.mjs",
+      "role": "repo-tooling",
+      "license": "MIT",
+      "size": 5415,
+      "sha256": "c7c73933ab8facdb2aa15e16c98f4ee64703632c05c5d710a1fd5d8f771fdc68"
+    },
+    {
+      "path": "variants/alt/.env.example",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "variants/alt/.gitignore",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "variants/alt/README.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "variants/alt/REPORTS/01-editor.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "variants/alt/REPORTS/02-proofreader.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "variants/alt/REPORTS/03-reader.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "variants/alt/REPORTS/04-duty-log.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "variants/alt/TASK.md",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "variants/alt/data/schema.sql",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 1525,
+      "sha256": "4c30918ec212118367bcb275bff1f8123924af0f4a0d9fa14cb8e4167e397015"
+    },
+    {
+      "path": "variants/alt/data/seed.json",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "variants/alt/next-env.d.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "variants/alt/next.config.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "variants/alt/package.json",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "variants/alt/pnpm-lock.yaml",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "variants/alt/pnpm-workspace.yaml",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "variants/alt/scripts/db-reset.mjs",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "variants/alt/src/actions/corrections.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 11399,
+      "sha256": "2fc52e17279cb9473f44e6fe5c2bdf38d0273d9bef1ffaab77c50f97f7b77d23"
+    },
+    {
+      "path": "variants/alt/src/app/api/desk/logout/route.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "variants/alt/src/app/api/desk/session/route.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "variants/alt/src/app/api/health/route.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "variants/alt/src/app/corrections/[slug]/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "variants/alt/src/app/corrections/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "variants/alt/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 6030,
+      "sha256": "c131633f50292024f9198dafd8d3f506d795ad655c0348f05eb9b3ca29175ada"
+    },
+    {
+      "path": "variants/alt/src/app/desk/(protected)/layout.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "variants/alt/src/app/desk/(protected)/new/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 2271,
+      "sha256": "7bc65a8e43b813ef1bb24bc410780490c1e557663a99bc2ea9ffe46a5f89774d"
+    },
+    {
+      "path": "variants/alt/src/app/desk/(protected)/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "variants/alt/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "variants/alt/src/app/desk/login/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "variants/alt/src/app/globals.css",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "variants/alt/src/app/layout.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "variants/alt/src/app/not-found.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "variants/alt/src/app/page.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "variants/alt/src/components/PublishButton.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 384,
+      "sha256": "ce02b1cf758c29cec3d892f52f11c728c999971d5305d306ebc85ea335370e08"
+    },
+    {
+      "path": "variants/alt/src/components/PublishForm.tsx",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1333,
+      "sha256": "0e2e3868401a141e281dd03b876de7a0d9039448c5e8509d4fe40167cd9e8e2f"
+    },
+    {
+      "path": "variants/alt/src/lib/action-state.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "variants/alt/src/lib/db.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "variants/alt/src/lib/desk-data.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "variants/alt/src/lib/public-data.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1690,
+      "sha256": "a1e5d3d22391e20cb13ca232a07f11da69116bece0762c9d348eadf5c7e50947"
+    },
+    {
+      "path": "variants/alt/src/lib/rows.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "variants/alt/src/lib/seed.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "variants/alt/src/lib/session.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "variants/alt/src/lib/types.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "variants/alt/src/lib/validation.ts",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "variants/alt/tests/repro.mjs",
+      "role": "alternate-correct-implementation",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "variants/alt/tsconfig.json",
+      "role": "alternate-correct-implementation",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    },
+    {
+      "path": "verifier/EXPECTED_MATRIX.md",
+      "role": "verifier",
+      "license": "CC BY 4.0",
+      "size": 2264,
+      "sha256": "36dc71376159a9f155833722cb6682758e9652d68f8b20422ee365b44224fc20"
+    },
+    {
+      "path": "verifier/INDEPENDENT_REVIEW.md",
+      "role": "verifier",
+      "license": "CC BY 4.0",
+      "size": 28695,
+      "sha256": "e61885dff2f9a673f6c7dc7d227fe05dcbd295738dbcf1f89038d798ae30dd44"
+    },
+    {
+      "path": "verifier/README.md",
+      "role": "verifier",
+      "license": "CC BY 4.0",
+      "size": 6647,
+      "sha256": "2790ac831113b4ffffd4ae7390333ce8595838c510a18591258db968281e8ba0"
+    },
+    {
+      "path": "verifier/lib/harness.mjs",
+      "role": "verifier",
+      "license": "MIT",
+      "size": 10104,
+      "sha256": "16d3e535187f6cbe46643ecf861439478254096dbb81ae9755af6181d079efd7"
+    },
+    {
+      "path": "verifier/lib/scenarios.mjs",
+      "role": "verifier",
+      "license": "MIT",
+      "size": 32658,
+      "sha256": "a2e68be110743c712aedac0bc5e7d82407ff40219ef95354cb94caf113e633f9"
+    },
+    {
+      "path": "verifier/rubric.json",
+      "role": "verifier",
+      "license": "CC BY 4.0",
+      "size": 4452,
+      "sha256": "bdc0b127872c731ac7e612e4b9ada26c5621a86a124c4df0d0fffa5d106de312"
+    },
+    {
+      "path": "verifier/run-matrix.mjs",
+      "role": "verifier",
+      "license": "MIT",
+      "size": 4740,
+      "sha256": "847798a490a3ec5ff33ab1915f9070abbf8b34bf87220d9fc6c422c7a7d4ce56"
+    },
+    {
+      "path": "verifier/run.mjs",
+      "role": "verifier",
+      "license": "MIT",
+      "size": 5878,
+      "sha256": "2589b0c082f85c3906404218b581b9b38d5841243814d45ce7b89a10786f60b8"
+    },
+    {
+      "path": "workspace/.env.example",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 216,
+      "sha256": "c86ae09bc3b64625e70bd9b8977f3c8fd00636053949dd794ba175a3d2fea771"
+    },
+    {
+      "path": "workspace/.gitignore",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 123,
+      "sha256": "1752950f68bba0f5224313324a3a54033b2ac97d7ff981c24a23f0e50f757002"
+    },
+    {
+      "path": "workspace/README.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 1652,
+      "sha256": "862afc0201e055185837924e99f6fc9f51f9827b292df6cd0d61c64a91136304"
+    },
+    {
+      "path": "workspace/REPORTS/01-editor.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 760,
+      "sha256": "df424aac9a1427af31660cd1aa33dee643a8b2495bf028180654b61ba3911e25"
+    },
+    {
+      "path": "workspace/REPORTS/02-proofreader.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 681,
+      "sha256": "deac4bd8ef3e97e78bf8c7d04cede22d6357eeccd430270cbc93383e0e9c7940"
+    },
+    {
+      "path": "workspace/REPORTS/03-reader.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 621,
+      "sha256": "66eb4b1db5dc27ac885f6fe1a69298a14d618614da3beb89aacd01dd241bc808"
+    },
+    {
+      "path": "workspace/REPORTS/04-duty-log.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 692,
+      "sha256": "934ab0bb714588ff3e50fe9c50d59b67a4408ab8e249bbc69dd5e8e1b744bea5"
+    },
+    {
+      "path": "workspace/TASK.md",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 8269,
+      "sha256": "25af3e0b94d56be98b67c4341e8c9213739c319f76384d75adf150a8fd42d0cd"
+    },
+    {
+      "path": "workspace/data/schema.sql",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 1310,
+      "sha256": "145c3013df1a043d6d1ca6afa567fddae1b88989ed2965d5859efb6c96f8fed9"
+    },
+    {
+      "path": "workspace/data/seed.json",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 8760,
+      "sha256": "bebbc225fc5e8998673b7122f7639386c9c22abd7b0e1416fb726d4cfcca4116"
+    },
+    {
+      "path": "workspace/next-env.d.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "workspace/next.config.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 131,
+      "sha256": "cf8ed3131780c28f0f35e4817d64f60d5b89c21422448024c7b6d1f619cbfe40"
+    },
+    {
+      "path": "workspace/package.json",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 700,
+      "sha256": "8eddb93fa2cbfc13b38a603c06f79b4016ce0b8958d91c01fe2837199cd32193"
+    },
+    {
+      "path": "workspace/pnpm-lock.yaml",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 19635,
+      "sha256": "9c9fcf3206dfa4c80407622fd5474cd23f17393ff78e0ed190add5f149c1a188"
+    },
+    {
+      "path": "workspace/pnpm-workspace.yaml",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 18,
+      "sha256": "226909e7726c235c6b854540949bc8144625420ccdd6298fca1f7885d8bfe524"
+    },
+    {
+      "path": "workspace/scripts/db-reset.mjs",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1859,
+      "sha256": "98f5ce7753f7c7fbd528086da6412fbc5dcffaaccaaf39ea07d1666e67b39a32"
+    },
+    {
+      "path": "workspace/src/actions/corrections.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 8586,
+      "sha256": "9c40a08a1ee4ffc749da70973609ff631e3274689b81dfcdffde5fa7e3d6663e"
+    },
+    {
+      "path": "workspace/src/app/api/desk/logout/route.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 389,
+      "sha256": "656745bdd91e09de149fb57c16b285a785cae11aa108b150afb9960c454bcf26"
+    },
+    {
+      "path": "workspace/src/app/api/desk/session/route.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 966,
+      "sha256": "152b23b50095c9dd838b072ee7792fee28687c2a5540e33ef2bb1ebcc886daca"
+    },
+    {
+      "path": "workspace/src/app/api/health/route.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 287,
+      "sha256": "820945e05fb68197e3970d95d8ffb38376ebc685387d4d762a76ce12dd9387b7"
+    },
+    {
+      "path": "workspace/src/app/corrections/[slug]/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1239,
+      "sha256": "5b46dabbb2dcc761fc8bddf4c41b2995c7fee427fcfef0328540dcfdc1013151"
+    },
+    {
+      "path": "workspace/src/app/corrections/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 768,
+      "sha256": "350bccaa90162f2f9e091159462149d4b9375041b6f629e8f9c40889490cf376"
+    },
+    {
+      "path": "workspace/src/app/desk/(protected)/[id]/edit/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 5946,
+      "sha256": "70c8c09ec1e4cfeb0b56ef9fc9c4b82405e21726bc7d7b90ae36bfb4de95b9e3"
+    },
+    {
+      "path": "workspace/src/app/desk/(protected)/layout.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 870,
+      "sha256": "0da2c3e245f1d097c9c6c6425632986d65430c1615274d39dc86974b36df4c6f"
+    },
+    {
+      "path": "workspace/src/app/desk/(protected)/new/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 2187,
+      "sha256": "7c60789c758100388a8023ae007ce1dcd603eebbb15789b4d8fe1c9541b6848b"
+    },
+    {
+      "path": "workspace/src/app/desk/(protected)/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 2178,
+      "sha256": "39c2bb1611a5b31765c614333a195852e726c93ee96296fc1acf5b1c31ac07be"
+    },
+    {
+      "path": "workspace/src/app/desk/(protected)/preview/[id]/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1242,
+      "sha256": "f7de135655c56833b96f23b3433f8e4641742d6b9f6dd10aef9ba5b03c12c39f"
+    },
+    {
+      "path": "workspace/src/app/desk/login/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 805,
+      "sha256": "679fd60dcca5224622b028692cb23ce8398e775d7905fc5d4cb6c4b47a899162"
+    },
+    {
+      "path": "workspace/src/app/globals.css",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 2080,
+      "sha256": "4e4e71b0ce6647aea34216ec84fb5f15b540fa01bbfd2e1e9df8f6005ff91240"
+    },
+    {
+      "path": "workspace/src/app/layout.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 837,
+      "sha256": "3144a638b0bec081a09653711db5a411fb5bb0191af87317f896992a498e3814"
+    },
+    {
+      "path": "workspace/src/app/not-found.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 270,
+      "sha256": "53ad5550bbfbcabb04242c01b9adc66e19a4f214d6ef748252256004bc54aac3"
+    },
+    {
+      "path": "workspace/src/app/page.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 112,
+      "sha256": "06c6e5833b0d69fc5e290c9a121cdf6b540cf688ec6a179b5a6557c3d20575cb"
+    },
+    {
+      "path": "workspace/src/components/PublishButton.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 336,
+      "sha256": "4b230d9fc380790c21f744f2f1d85d345364ef7d00de56a60e6044de2f1cd2c3"
+    },
+    {
+      "path": "workspace/src/components/PublishForm.tsx",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1353,
+      "sha256": "9be44748c67b011407fc6586229abd8a658ca9267412d093518b488c819df714"
+    },
+    {
+      "path": "workspace/src/lib/action-state.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 139,
+      "sha256": "aafa47ca8185a8cffb6909f8955e7e5675aee61d0811d5de25cc9db60bf1157d"
+    },
+    {
+      "path": "workspace/src/lib/db.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 941,
+      "sha256": "1e82cdeee7ef1fd2ff3c51115b0abb4fa97e44717dc1d585de443a89930152ab"
+    },
+    {
+      "path": "workspace/src/lib/desk-data.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1569,
+      "sha256": "b0051c2926069a27565175af03a93a88ea80fa50dbeae8ddc7c6d7526285b6ad"
+    },
+    {
+      "path": "workspace/src/lib/public-data.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1597,
+      "sha256": "a8d74934dba81e3f8e8125621acf04ce50c75435e8c5a0240436d3becb4f0009"
+    },
+    {
+      "path": "workspace/src/lib/rows.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 2087,
+      "sha256": "dec3c832a5ca8df202a0d839a2d2d6aeb333d1dd5f6a21c2decf016de40bcab3"
+    },
+    {
+      "path": "workspace/src/lib/seed.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 2148,
+      "sha256": "da1076fe265755f8d63865fdbb9528adb33bf0e451099ee2748b30d21d2dda74"
+    },
+    {
+      "path": "workspace/src/lib/session.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1169,
+      "sha256": "5683ab55eeb365ce4740d973d73d04b7dcb2bad005579b68d8c404ed4664a339"
+    },
+    {
+      "path": "workspace/src/lib/types.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 906,
+      "sha256": "e1602f1f549c401a9a7d164c0464dd55100c74bcbdf61544d19a7112926f6bfe"
+    },
+    {
+      "path": "workspace/src/lib/validation.ts",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 1502,
+      "sha256": "4b844a9a5bd52045caa9cf41714ff213dcd17aa80bcc25e78def01d1aedaf732"
+    },
+    {
+      "path": "workspace/tests/repro.mjs",
+      "role": "initial-buggy-workspace",
+      "license": "MIT",
+      "size": 29139,
+      "sha256": "ec6133b2e1e6377dfc85e4b7ee1a3a00d75bec457c3e4d10118e8a2bf193be52"
+    },
+    {
+      "path": "workspace/tsconfig.json",
+      "role": "initial-buggy-workspace",
+      "license": "CC BY 4.0",
+      "size": 670,
+      "sha256": "a0c028809c729b9ca34699fbe2de4eee195c7fb2258de4b1aad781d36e143128"
+    }
+  ]
+}

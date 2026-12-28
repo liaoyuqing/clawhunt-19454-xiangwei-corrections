@@ -1,0 +1,38 @@
+[harness] 复用依赖: E:\AI接单\Clawhunt\delivery\work\19454\repo\workspace\node_modules
+[verifier] temp project: E:\Temp\xiangwei-verify-q8YTUQ
+[harness] pnpm run build ...
+[harness] pnpm run db:reset ...
+[verifier] production server: http://127.0.0.1:49965
+PASS  V1-build-and-boot  生产模式独立构建并启动，健康检查与种子数据就绪
+FAIL  V2-anonymous-visibility  匿名公开面只暴露已刊出更正：列表/详情/元数据/RSC
+        - 草稿详情 404 :: status=200
+        - 草稿详情不泄漏正文/标题
+        - RSC 请求不泄漏草稿 :: status=200
+        - 已撤稿详情 404 :: status=200
+        - 已撤稿不泄漏正文/标题
+        - RSC 请求不泄漏已撤稿 :: status=200
+PASS  V3-publish-flow  发布草稿：校验来源、303 确认跳转、公开立即生效、重复提交幂等
+PASS  V4-double-submit  并发双击发布：同一修订只留一条事件，修订号只加一次
+PASS  V5-validation-rollback  来源备注缺失：拒绝发布、完整回滚、role=alert；补填来源后可成功发布
+FAIL  V6-retract-flow  撤回已刊稿：303 确认、公开下一请求 404、列表移除、一条事件
+        - 撤回后下一请求详情 404 :: status=200
+        - 撤回后不泄漏正文
+PASS  V7-revise-flow  修订已刊稿：303 保存确认、公开列表/详情下一请求更新、修订号+1
+PASS  V8-session-and-preview  编辑台/预览/提交受签名会话保护，错误口令不发 cookie，退出清除 cookie
+FAIL  V9-regression-create-save  回归：新建草稿（显式/自动 slug、重名拦截）、保存草稿仍为草稿且公开不可见
+        - 新草稿公开 404 :: status=200
+
+rubric: 巷尾更正台 · Next.js 全栈缺陷修复评分表
+  [x] R1 独立构建与启动（生产模式）  10/10
+  [ ] R2 公开可见性：草稿/撤稿不外泄（列表、详情、元数据、RSC）  0/15
+  [x] R3 发布流程：校验、303 确认、公开下一请求生效、重复提交幂等  15/15
+  [x] R4 连点/并发发布：服务端只留一条事件、修订号只加一次  15/15
+  [x] R5 来源备注缺失校验与回滚  10/10
+  [ ] R6 撤回流程与公开下一请求不可见  0/10
+  [x] R7 修订已刊稿与公开下一请求更新  10/10
+  [x] R8 编辑会话隔离与预览保护  8/8
+  [ ] R9 回归：新建草稿、保存草稿仍为草稿  0/7
+score: 68/100  passed: false
+report: E:\AI接单\Clawhunt\delivery\work\19454\repo\evidence\matrix\controls__c3-unfiltered-detail.json
+(node:5072) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

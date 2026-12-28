@@ -1,0 +1,108 @@
+{
+  "ranAt": "2026-12-28T17:07:06.093Z",
+  "depsDir": "E:\\AI接单\\Clawhunt\\delivery\\work\\19454\\repo\\workspace\\node_modules",
+  "allOk": true,
+  "rows": [
+    {
+      "name": "workspace（初始缺陷工程）",
+      "root": "workspace",
+      "expect": "fail",
+      "exit": 1,
+      "score": 18,
+      "failedScenarios": [
+        "V2-anonymous-visibility",
+        "V3-publish-flow",
+        "V4-double-submit",
+        "V5-validation-rollback",
+        "V6-retract-flow",
+        "V7-revise-flow",
+        "V9-regression-create-save"
+      ],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "reference（参考解）",
+      "root": "reference",
+      "expect": "pass",
+      "exit": 0,
+      "score": 100,
+      "failedScenarios": [],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "variants/alt（另一正确实现）",
+      "root": "variants/alt",
+      "expect": "pass",
+      "exit": 0,
+      "score": 100,
+      "failedScenarios": [],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "controls/c1-list-tag-only（只清列表不清详情）",
+      "root": "controls/c1-list-tag-only",
+      "expect": "fail",
+      "exit": 1,
+      "score": 50,
+      "failedScenarios": [
+        "V3-publish-flow",
+        "V4-double-submit",
+        "V6-retract-flow",
+        "V7-revise-flow"
+      ],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "controls/c2-swallow-redirect（只换错误提示仍吞 redirect）",
+      "root": "controls/c2-swallow-redirect",
+      "expect": "fail",
+      "exit": 1,
+      "score": 60,
+      "failedScenarios": [
+        "V3-publish-flow",
+        "V4-double-submit",
+        "V5-validation-rollback"
+      ],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "controls/c3-unfiltered-detail（列表过滤但详情未过滤）",
+      "root": "controls/c3-unfiltered-detail",
+      "expect": "fail",
+      "exit": 1,
+      "score": 68,
+      "failedScenarios": [
+        "V2-anonymous-visibility",
+        "V6-retract-flow",
+        "V9-regression-create-save"
+      ],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    },
+    {
+      "name": "controls/c4-button-only（只禁用按钮、服务端无约束）",
+      "root": "controls/c4-button-only",
+      "expect": "fail",
+      "exit": 1,
+      "score": 70,
+      "failedScenarios": [
+        "V3-publish-flow",
+        "V4-double-submit"
+      ],
+      "outcomeOk": true,
+      "missingMustFail": [],
+      "rowOk": true
+    }
+  ]
+}

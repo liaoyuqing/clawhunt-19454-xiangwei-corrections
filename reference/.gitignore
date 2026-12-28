@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+data/*.db
+data/*.db-*
+.env.local
+.env
+npm-debug.log*
+server.out.log
+server.err.log

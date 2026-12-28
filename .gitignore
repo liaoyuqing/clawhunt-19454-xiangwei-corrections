@@ -1,0 +1,19 @@
+# 依赖与构建产物
+**/node_modules/
+**/.next/
+**/out/
+**/*.tsbuildinfo
+# 运行期数据库（由 db:reset 或首次请求生成）
+**/data/*.db
+**/data/*.db-wal
+**/data/*.db-shm
+data/*.db
+data/*.db-wal
+data/*.db-shm
+# 本地日志
+**/server.out.log
+**/server.err.log
+**/build.log
+**/repro-ref.log
+.env
+.env.local
